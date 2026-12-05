@@ -2,8 +2,5 @@
 User-agent: *
 Allow: /
 
-# Host
-Host: https://novadev.solutions
-
 # Sitemaps
-Sitemap: https://novadev.solutions/sitemap.xml
+Sitemap: https://nova-it-solutions.vercel.app/sitemap.xml
