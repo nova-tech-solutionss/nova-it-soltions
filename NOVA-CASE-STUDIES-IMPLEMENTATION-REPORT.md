@@ -1,6 +1,6 @@
 # Nova IT Solutions — Phase 5 Implementation Report
 
-**Status:** implemented locally for owner review; not deployed or pushed.
+**Status:** pushed on `feature/case-studies`; deployed and route-checked on a Vercel preview. No production deployment.
 **Research checked:** December 5, 2026.
 **Content basis:** `NOVA-CASE-STUDIES-PHASE-5.md` and the linked original publisher pages.
 
@@ -108,6 +108,7 @@ These are production-build browser captures. The baseline homepage capture was t
 | Browser console | Fresh isolated production context: 0 errors and 0 warnings on the index. Earlier development HMR connection errors came from stopping the dev server before production review and were not reproduced in the fresh production context. |
 | Protected assets | All 10 requested protected image hashes match prior project records. Computed hero/section images remain `cover`, centered, opacity `1`, filter `none`; footer images remain `contain`, centered, opacity `1`, filter `none`. Original responsive wrappers still show desktop footer art at desktop widths and mobile art at mobile widths; the section 2 art remains hidden below its existing breakpoint. |
 | `git diff --check` | Passed. |
+| Vercel preview | Deployment `dpl_5wuBiv9BFXwGFGVUrZwZw8PuV8kR` for `feature/case-studies` commit `eab30fd` reached `READY`; homepage, case study index, and all six detail routes returned HTTP 200. |
 
 Accessibility results are from axe and browser checks, not a screen-reader session or a WCAG conformance certification. No Lighthouse executable was installed, and no performance lab or field measurements were run; no performance score or Core Web Vitals result is claimed. The case-study content is server-rendered and uses existing local logos.
 
@@ -131,4 +132,4 @@ Accessibility results are from axe and browser checks, not a screen-reader sessi
 - Publisher reports can be edited; the source links provide the verification reference used for this implementation.
 - Detail metadata preserves the SEO titles and descriptions supplied in the specification. Some titles are longer than common display heuristics, and five supplied descriptions are below 120 characters; changing them would depart from the specified metadata.
 - The production build reports the existing multiple-lockfile workspace-root inference warning (`/Users/eduardofajardo/pnpm-lock.yaml` and this project’s `package-lock.json`). No dependency was installed and no environment variables were changed.
-- No real email, deployment, push, or production configuration change occurred.
+- No real email or production configuration change occurred. The branch and its preview deployment are available for review; no production deployment occurred.
