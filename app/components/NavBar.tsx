@@ -31,6 +31,7 @@ export default function NavBar() {
 
         <div className="hidden items-center gap-8 md:flex">
           <Link href="/services" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Services</Link>
+          <Link href="/case-studies" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Case Studies</Link>
           <Link href="/about" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">About</Link>
           <Link href="mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova" onClick={() => { if (typeof window !== "undefined") window.gtag?.("event", "strategy_call_clicked"); }} className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Talk to Nova</Link>
           <button type="button" onClick={startAssessment} className="min-h-11 rounded-sm bg-slate-950 px-5 text-sm font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-blue-700">Get Started</button>
@@ -43,7 +44,7 @@ export default function NavBar() {
 
       <div id="mobile-navigation" hidden={!menuOpen} className="border-t border-slate-200 bg-white px-5 py-4 md:hidden">
         <nav aria-label="Mobile navigation" className="mx-auto flex max-w-7xl flex-col items-stretch">
-          {[["Services", "/services"], ["About", "/about"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setMenuOpen(false)} aria-current={pathname === href ? "page" : undefined} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">{label}</Link>)}
+          {[["Services", "/services"], ["Case Studies", "/case-studies"], ["About", "/about"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setMenuOpen(false)} aria-current={pathname === href ? "page" : undefined} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">{label}</Link>)}
           <Link href="mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova" onClick={() => { setMenuOpen(false); if (typeof window !== "undefined") window.gtag?.("event", "strategy_call_clicked"); }} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">Talk to Nova</Link>
           <button type="button" onClick={startAssessment} className="mt-4 min-h-12 rounded-sm bg-slate-950 px-5 text-left text-base font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Get Started</button>
         </nav>

@@ -11,6 +11,7 @@ import HowWeHelpSection from "./components/HowWeHelpSection";
 import TechnologyEcosystem from "./components/TechnologyEcosystem";
 import NovaApproach from "./components/NovaApproach";
 import ClientFirstMethodology from "./components/ClientFirstMethodology";
+import CaseStudiesFeature from "./components/CaseStudiesFeature";
 import { getAssessmentHref } from "@/lib/attribution";
 
 
@@ -28,6 +29,7 @@ export default function Home() {
         <TechnologyEcosystem />
         <ClientFirstMethodology />
         <ServiceSection />
+        <CaseStudiesFeature />
         <section aria-labelledby="assessment-promo-title" className="border-y border-slate-200 bg-slate-50 px-5 py-14 sm:px-8 sm:py-16">
           <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[minmax(0,1fr)_20rem] md:items-center md:gap-16">
             <div>

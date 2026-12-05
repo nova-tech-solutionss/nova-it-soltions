@@ -76,6 +76,7 @@ export default function Footer() {
             <ul className="mt-5 space-y-3 text-sm">
               <li><Link href="/about" className="transition hover:text-blue-600">About us</Link></li>
               <li><Link href="/services" className="transition hover:text-blue-600">Services</Link></li>
+              <li><Link href="/case-studies" className="transition hover:text-blue-600">Case Studies</Link></li>
               <li><AssessmentLink className="transition hover:text-blue-600">Free IT readiness assessment</AssessmentLink></li>
               <li><a href="mailto:info@novateam.team" className="transition hover:text-blue-600">Email Nova</a></li>
             </ul>
