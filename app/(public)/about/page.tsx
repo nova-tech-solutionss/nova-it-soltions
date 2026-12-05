@@ -1,10 +1,8 @@
 'use client'
 import {motion} from 'motion/react';
 import { useRouter } from 'next/navigation';
-import { Target, Shield, Heart, Lightbulb, Eye, Award, TrendingUp} from "lucide-react";
-import { GeometricShape } from '../components/GeometricShape';
-import { Button } from '../components/Button';
-import CTASec from '../components/CTA';
+import { getAssessmentHref } from '@/lib/attribution';
+import { Target, Shield, Heart, Lightbulb, Eye} from "lucide-react";
 import { CTASection } from '../components/CTASection';
 import { ParticleField } from '../components/ParticleField';
 
@@ -12,29 +10,21 @@ export default function AboutPage(){
 
     const router = useRouter();
 
-    const timeline = [
-            { year: '2018', title: 'Founded', description: 'Nova IT Solutions was born with a mission to democratize enterprise technology.' },
-            { year: '2019', title: 'First Major Client', description: 'Secured partnership with Fortune 500 financial institution.' },
-            { year: '2021', title: 'AI Division', description: 'Launched dedicated AI and machine learning practice.' },
-            { year: '2023', title: 'National Expansion', description: 'Expanded operations to serve clients across all 50 states.' },
-            { year: '2025', title: 'Industry Leader', description: 'Recognized as top IT solutions provider with 500+ successful projects.' },
-        ];
-
     const values = [
             {
             icon: <Target size={28} />,
             title: 'Results-Driven',
-            description: 'We measure success by your success. Every solution is designed to deliver measurable ROI.',
+            description: 'We define success with each organization around the operational outcome the work should support.',
             },
             {
             icon: <Lightbulb size={28} />,
             title: 'Innovation First',
-            description: 'We stay ahead of technology trends to provide cutting-edge solutions that future-proof your business.',
+            description: 'We select tools and approaches to fit the requirements, systems, and constraints of each project.',
             },
             {
             icon: <Shield size={28} />,
             title: 'Security & Trust',
-            description: 'Enterprise-grade security and transparent communication in everything we do.',
+            description: 'Security requirements and clear communication inform how we plan and deliver technology work.',
             },
             {
             icon: <Heart size={28} />,
@@ -45,7 +35,7 @@ export default function AboutPage(){
 
   return (
     <>
-        <div className="min-h-screen">
+        <main id="main-content" className="min-h-screen">
       {/* Hero */}
       <section className="relative pt-20 flex items-center justify-center overflow-hidden">
         
@@ -76,42 +66,18 @@ export default function AboutPage(){
             transition={{ delay: 0.2 }}
             className="text-xl text-gray-700 max-w-3xl mx-auto mb-12"
           >
-            We're a team of engineers, designers, and strategists passionate about building technology solutions that drive real business value.
+            We&apos;re a team of engineers, designers, and strategists passionate about building technology solutions that drive real business value.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto"
-          >
-            {[
-              { value: '500+', label: 'Projects Delivered' },
-              { value: '98%', label: 'Client Satisfaction' },
-              { value: '50+', label: 'Team Members' },
-              { value: '7 Years', label: 'In Business' },
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.4 + index * 0.1 }}
-                className="text-center"
-              >
-                <div className="text-3xl md:text-4xl text-[#4E7BFF] mb-2">{stat.value}</div>
-                <div className="text-sm text-[#A9B3C9]">{stat.label}</div>
-              </motion.div>
-            ))}
-          </motion.div>
         </div>
       </section>
 
       {/* Mission & Vision */}
-      <section className="relative py-32 px-6 lg:px-20 bg-white">
+      <section className="relative py-16 px-5 sm:py-20 sm:px-8 lg:py-32 lg:px-20 bg-white">
         <div className="max-w-[1400px] mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             <motion.div
-              initial={{ opacity: 0, x: -40 }}
+              initial={false}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               className="relative p-10 rounded-2xl bg-gradient-to-br from-white/5 to-transparent border border-gray-200 shadow-md"
@@ -123,11 +89,10 @@ export default function AboutPage(){
               <p className="text-lg text-gray-600 leading-relaxed">
                 To empower businesses with cutting-edge technology solutions that drive growth, efficiency, and innovation. We believe every organization deserves access to enterprise-grade software and AI capabilities, regardless of size.
               </p>
-              <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-[#4E7BFF]/10 rounded-full blur-3xl" />
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, x: 40 }}
+              initial={false}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               className="relative p-10 rounded-2xl bg-gradient-to-br from-white/5 to-transparent border border-gray-200 shadow-lg"
@@ -139,67 +104,16 @@ export default function AboutPage(){
               <p className="text-lg text-gray-600 leading-relaxed">
                 To be the most trusted technology partner for businesses across America, recognized for excellence in AI innovation, software craftsmanship, and client success. We envision a future where technology seamlessly amplifies human potential.
               </p>
-              <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-[#4E7BFF]/10 rounded-full blur-3xl" />
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Timeline */}
-      <section className="relative py-10 px-6 lg:px-20">
-        <div className="max-w-[1200px] mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-20"
-          >
-            <span className="inline-block px-4 py-2 bg-[#4E7BFF]/10 border border-[#4E7BFF]/20 rounded-full text-[#4E7BFF] text-sm mb-8">
-              <h3>Our Journey</h3>
-            </span>
-            <p className="text-xl text-gray-500">
-              From startup to industry leader, here's how we've grown.
-            </p>
-          </motion.div>
-
-          <div className="relative">
-            {/* Timeline line */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-[#4E7BFF]/50 to-transparent hidden lg:block" />
-
-            {timeline.map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.2 }}
-                className={`relative flex items-center mb-16 last:mb-0 ${
-                  index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
-                }`}
-              >
-                <div className={`flex-1 ${index % 2 === 0 ? 'lg:pr-16 lg:text-right' : 'lg:pl-16 lg:text-left'}`}>
-                  <div className="inline-block px-4 py-2 bg-[#4E7BFF]/10 border border-[#4E7BFF]/20 rounded-full text-[#4E7BFF] mb-4">
-                    {item.year}
-                  </div>
-                  <h3 className="mb-3">{item.title}</h3>
-                  <p className="text-[#A9B3C9]">{item.description}</p>
-                </div>
-
-                {/* Center dot */}
-                <div className="hidden lg:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-[#4E7BFF] border-4 border-[#0A0F1F] z-10" />
-
-                <div className="flex-1" />
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Our Approach / Values */}
-      <section className="relative py-32 px-6 lg:px-20 bg-white">
+      <section className="relative py-16 px-5 sm:py-20 sm:px-8 lg:py-32 lg:px-20 bg-white">
         <div className="max-w-[1400px] mx-auto">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="text-center mb-16"
@@ -217,7 +131,7 @@ export default function AboutPage(){
             {values.map((value, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 40 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
@@ -234,7 +148,6 @@ export default function AboutPage(){
                 <h3 className="mb-3 font-semibold">{value.title}</h3>
                 <p className="text-gray-500 text-sm">{value.description}</p>
 
-                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-[#4E7BFF]/5 rounded-full blur-2xl" />
               </motion.div>
             ))}
           </div>
@@ -242,10 +155,10 @@ export default function AboutPage(){
       </section>
 
       {/* Founder Spotlight */}
-      <section className="relative py-32 px-6 lg:px-20">
+      <section className="relative py-16 px-5 sm:py-20 sm:px-8 lg:py-32 lg:px-20">
         <div className="max-w-[1200px] mx-auto">
           <motion.div
-            initial={{ opacity: 0, y: 40 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="relative rounded-3xl overflow-hidden"
@@ -261,30 +174,15 @@ export default function AboutPage(){
                   </div>
                   <h2 className="mb-2 text-white font-semibold text-lg">Eduardo Fajardo</h2>
                   <p className="text-[#4E7BFF] mb-6">Founder & CEO</p>
-                  <div className="flex items-center space-x-4 mb-8">
-                    <div className="flex items-center space-x-2">
-                      <Award size={20} className="text-[#4E7BFF]" />
-                      <span className="text-sm text-white">20+ Years Experience</span>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <TrendingUp size={20} className="text-[#4E7BFF]" />
-                      <span className="text-sm text-[#A9B3C9]">Former CTO</span>
-                    </div>
-                  </div>
                 </div>
 
                 <div className="space-y-6">
                   <p className="text-lg text-[#DCE1EB] leading-relaxed">
-                    "Technology should empower, not complicate. That's why we focus on building solutions that are powerful yet intuitive, cutting-edge yet reliable."
+                    &quot;Technology should empower, not complicate. That&apos;s why we focus on building solutions that are powerful yet intuitive, cutting-edge yet reliable.&quot;
                   </p>
                   <p className="text-gray-300 leading-relaxed">
-                    With over two decades in enterprise technology and AI, Eduardo founded Nova IT Solutions to bridge the gap between complex technology and business value. He's led digital transformations for Fortune 500 companies and helped hundreds of businesses leverage AI for competitive advantage.
+                    Nova&apos;s work starts by listening to understand an organization&apos;s business, constraints, users, and workflows. Eduardo founded Nova IT Solutions to connect technology decisions with operational needs, aligning software, IT operations, staffing, and compliance considerations around how teams work.
                   </p>
-                  <div className="flex space-x-4">
-                    <Button variant="outline" size="sm">
-                      Connect on LinkedIn
-                    </Button>
-                  </div>
                 </div>
               </div>
             </div>
@@ -293,23 +191,23 @@ export default function AboutPage(){
       </section>
 
       {/* CTA */}
-      <section className="py-32 px-6 lg:px-20">
+      <section className="py-16 px-5 sm:py-20 sm:px-8 lg:py-32 lg:px-20">
         <div className="max-w-[1200px] mx-auto">
           <CTASection
-            title="Join Us on This Journey"
-            description="Partner with a team that's committed to your success and passionate about technology innovation."
+            title="Discuss the needs behind your next project"
+            description="Tell us about your systems, workflows, or delivery constraints. Start with the assessment or request a strategy call."
             primaryButton={{
-              text: 'Work With Us',
-              onClick: () => router.push('/contact'),
+              text: 'Start Free Assessment',
+              onClick: () => router.push(getAssessmentHref('', window.location.search)),
             }}
             secondaryButton={{
-              text: 'View Our Work',
-              onClick: () => router.push('/case-studies'),
+              text: 'Request a Strategy Call',
+              onClick: () => { window.gtag?.('event', 'strategy_call_clicked'); window.location.href = 'mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova'; },
             }}
           />
         </div>
       </section>
-    </div>
+    </main>
     </>
   )
 

@@ -1,211 +1,53 @@
 'use client'
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
-import { ChevronDown } from "lucide-react";
-
-
+import { usePathname, useRouter } from "next/navigation";
+import { getAssessmentHref, saveCampaignAttribution } from "@/lib/attribution";
+import { Menu, X } from "lucide-react";
 
 export default function NavBar() {
-    const [menuOpen, setMenuOpen] = useState(false);
-    const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const router = useRouter();
+  const pathname = usePathname();
 
-    const router = useRouter();
+  useEffect(() => {
+    saveCampaignAttribution(window.location.search);
+  }, [pathname]);
 
-    const industries = [
-                    {
-                        name: 'Healthcare',
-                        href: '/industries/healthcare'
-                    },,
-                    {
-                        name: 'Legal',
-                        href: '/industries/legal'
-                    },
-                    {
-                        name: '(AEC)',
-                        href: '/industries/aec'
-                    },
-                    {
-                        name: 'Government',
-                        href: '/industries/government'
-                    },
-                    {
-                        name: 'Other',
-                        href: '/industries/other'
-                    },
+  function startAssessment() {
+    setMenuOpen(false);
+    router.push(getAssessmentHref("", window.location.search));
+  }
 
-                ]
-    
-    const what_section = [
-        {
-            name: 'Fix Operational Systems',
-            href: '/services/custom-enterprise-software'
-        },
-        {
-            name: "Simiplify Workflows",
-            href: '/services/digital-experience'
-        },
-        {
-            name: "Reduce Manual Work",
-            href: '/services/ai-automation'
-        },
-        {
-            name: 'Improve Visibility & Control',
-            href: '/services/enterprise-portal'
-        }
-    ]
+  return (
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white">
+      <nav aria-label="Main navigation" className="mx-auto flex min-h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
+        <Link href="/" className="inline-flex min-h-11 items-center gap-3 rounded-sm" aria-label="Nova IT Solutions home">
+          <Image src="/images/nova_logo.png" alt="" width={36} height={36} priority />
+          <span className="text-xl font-semibold tracking-tight text-slate-950">Nova <span className="font-normal text-slate-600">IT Solutions</span></span>
+        </Link>
 
-    const how_section = [
-        {
-            name: 'Our Approach',
-            href: '/how-we-work/approach',
-
-        },
-        {
-            name: 'Clarity Before Code',
-            href: '/how-we-work/clarity-before-code'
-
-        },
-        {
-            name: 'Security & Complaince',
-            href: '/how-we-work/security-and-complaince'
-        }
-    ]
-
-    const company = [
-        {
-            name: 'About Us',
-            href: '/about'
-        },
-        {
-            name: 'Contact Us',
-            href: '/contact'
-        }
-    ]
-
-    const Dropdown = ({ label, items }: { label: string; items: any[] }) => (
-            <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown(label)}
-            onMouseLeave={() => setOpenDropdown(null)}
-            >
-            <button className="flex flex-inline items-center justify-center text-sm text-gray-700 transition-transform duration-200 hover:scale-105 hover:text-blue-600 transition">
-                {label} <ChevronDown className="w-4 h-4" />
-            </button>
-
-            {openDropdown === label && (
-                <div className="absolute top-full mt-2 w-64 bg-white shadow-lg rounded-lg py-2 z-50">
-                {items.map((item) => (
-                    <Link
-                    key={item.name}
-                    href={item.href}
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
-                    >
-                    {item.name}
-                    </Link>
-                ))}
-                </div>
-            )}
-            </div>
-        );
-    return (
-    <nav className="sticky top-0 z-50 bg-white w-full px-6 py-4 relative">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-            {/* Logo */}
-            <div className="flex items-center space-x-2">
-                <Link href="/" className="inline-flex gap-2 items-center">
-                    <Image
-                        src={'/images/nova_logo.png'}
-                        alt="Nova Suite"
-                        width={34}
-                        height={34}
-                        style={{ width: '34px', height: 'auto' }}
-                    />
-                    <span className="text-2xl font-medium text-gray-900 inline ml-4">Nova</span>
-                </Link>
-                
-            </div>
-
-            {/* Burger Icon */}
-            <button
-            className="md:hidden flex flex-col justify-center space-y-1.5 z-20"
-            onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Toggle Menu"
-            >
-            <div
-                className={`h-0.5 w-6 bg-black transition-transform duration-300 ${
-                menuOpen ? 'rotate-45 translate-y-[6px]' : ''
-                }`}
-            />
-            <div
-                className={`h-0.5 w-6 bg-black transition-all duration-300 ${
-                menuOpen ? 'opacity-0' : ''
-                }`}
-            />
-            <div
-                className={`h-0.5 w-6 bg-black transition-transform duration-300 ${
-                menuOpen ? '-rotate-45 -translate-y-[10px]' : ''
-                }`}
-            />
-            </button>
-
-            {/* Desktop Nav Links */}
-            <div className="hidden md:flex items-center space-x-8">
-                <Dropdown label="Company" items={company} />
-                <Link href="/services" className="flex flex-inline items-center justify-center text-sm text-gray-700 transition-transform duration-200 hover:scale-105 hover:text-blue-600 transition">
-                    Services
-                </Link>
-                
-                <Link
-                    href="/contact"
-                    className="bg-black text-white text-sm font-medium px-4 py-2 rounded-full transform transition-transform duration-200 hover:scale-105 hover:opacity-80 "
-                >
-                    Contact Us
-                </Link>
-            </div>
+        <div className="hidden items-center gap-8 md:flex">
+          <Link href="/services" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Services</Link>
+          <Link href="/about" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">About</Link>
+          <Link href="mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova" onClick={() => { if (typeof window !== "undefined") window.gtag?.("event", "strategy_call_clicked"); }} className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Talk to Nova</Link>
+          <button type="button" onClick={startAssessment} className="min-h-11 rounded-sm bg-slate-950 px-5 text-sm font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-blue-700">Get Started</button>
         </div>
 
-        {/* Mobile Dropdown */}
-        <div
-            className={`md:hidden absolute left-0 top-full w-full bg-white px-6 overflow-hidden transition-all duration-300 ${
-            menuOpen ? 'max-h-[900px] py-6' : 'max-h-0 py-0'
-            }`}
-        >
-            <div className="flex flex-col items-center text-center space-y-4">
+        <button type="button" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-sm text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 md:hidden" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="mobile-navigation">
+          {menuOpen ? <X aria-hidden="true" className="h-5 w-5" /> : <Menu aria-hidden="true" className="h-5 w-5" />}
+        </button>
+      </nav>
 
-                {[{ label: 'What We Do', items: what_section },
-                    { label: 'Industries', items: industries },
-                    { label: 'How We Work', items: how_section },
-                    { label: 'Company', items: company }
-                ].map(section => (
-                    <div key={section.label}>
-                    <p className=" font-bold text-lg text-gray-900 mb-2">{section.label}</p>
-                    {section.items.map(item => (
-                        <Link
-                        key={item?.name}
-                        href={item?.href || '#'}
-                        onClick={() => setMenuOpen(false)}
-                        className="block text-md text-gray-700 py-1"
-                        >
-                        {item?.name}
-                        </Link>
-                    ))}
-                    </div>
-                ))}
-                <button
-                    onClick={() => {
-                        setMenuOpen(false)
-                        router.push('/contact')
-                    }}
-                    className="bg-black text-white text-sm font-medium px-4 py-2 rounded-full hover:opacity-90 transition"
-                >
-                    Get Started
-                </button>
-            </div>
-        </div>
-    </nav>
-    )
-
+      <div id="mobile-navigation" hidden={!menuOpen} className="border-t border-slate-200 bg-white px-5 py-4 md:hidden">
+        <nav aria-label="Mobile navigation" className="mx-auto flex max-w-7xl flex-col items-stretch">
+          {[["Services", "/services"], ["About", "/about"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setMenuOpen(false)} aria-current={pathname === href ? "page" : undefined} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">{label}</Link>)}
+          <Link href="mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova" onClick={() => { setMenuOpen(false); if (typeof window !== "undefined") window.gtag?.("event", "strategy_call_clicked"); }} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">Talk to Nova</Link>
+          <button type="button" onClick={startAssessment} className="mt-4 min-h-12 rounded-sm bg-slate-950 px-5 text-left text-base font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Get Started</button>
+        </nav>
+      </div>
+    </header>
+  );
 }

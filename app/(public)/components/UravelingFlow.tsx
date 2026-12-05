@@ -1,134 +1,18 @@
-'use client';
-
-import { useEffect, useRef, useState } from 'react';
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import styles from '@/public/css/UnravelingFlow.module.css';
 
-gsap.registerPlugin(ScrollTrigger);
-
+const modernizationOutcomes = [
+  { title: 'Consolidating scattered systems', detail: 'Into secure, manageable operating environments.' },
+  { title: 'Reducing manual work', detail: 'That slows teams and increases compliance risk.' },
+  { title: 'Guiding technology decisions', detail: 'Before procurement, implementation, or risk grows harder to manage.' },
+  { title: 'Introducing secure automation', detail: 'Where repeatable work needs consistency, auditability, and speed.' },
+  { title: 'Strengthening service delivery', detail: 'So requests, data, and decisions move through the right channels.' },
+] as const;
 
 export default function UnravelingFlow() {
-  const sectionRef = useRef<HTMLDivElement>(null);
-  const lineRef = useRef<SVGPathElement>(null);
-  const nodesRef = useRef<HTMLDivElement[]>([]);
-  const conclusionRef = useRef<HTMLParagraphElement>(null);
-  const ctaRef = useRef<HTMLButtonElement>(null);
-
-  
-
-
-
-  useEffect(() => {
-
-    if (!lineRef.current || !sectionRef.current) return;
-
-    const mm = gsap.matchMedia();
-
-    mm.add('(min-width: 1024px)', () => {
-      const path = lineRef.current!;
-      const pathLength = path.getTotalLength();
-
-      const conclusion = conclusionRef.current;
-      const cta = ctaRef.current;
-
-      // --- Line setup ---
-      gsap.set(path, {
-        strokeDasharray: pathLength,
-        strokeDashoffset: pathLength,
-        opacity: 1,
-      });
-
-      // --- Text setup ---
-      if (conclusion && cta) {
-        gsap.set([conclusion, cta], {
-          scale: 0.95,
-          opacity: 0,
-          transformOrigin: 'center center',
-        });
-      }
-
-      // --- Main scroll trigger ---
-      ScrollTrigger.create({
-        trigger: sectionRef.current,
-        start: 'top top',
-        end: 'bottom bottom',
-        scrub: true,
-
-        onUpdate(self) {
-          // Draw line
-          gsap.to(path, {
-            strokeDashoffset: pathLength * (1 - self.progress),
-            overwrite: 'auto',
-            ease: 'none',
-          });
-
-          // When line finishes
-          if (self.progress > 0.98) {
-            gsap.to(path, {
-              opacity: 0,
-              duration: 0.85,
-              ease: 'power2.out',
-            });
-
-            if (conclusion) {
-              gsap.to(conclusion, {
-                scale: 1.5,
-                opacity: 1,
-                duration: 0.3,
-                ease: 'power3.out',
-                stagger: 0.08,
-              });
-            }
-          } else {
-            // Reverse when scrolling up
-            gsap.to(path, {
-              opacity: 1,
-              duration: 0.2,
-            });
-
-            if (conclusion ) {
-              gsap.to(conclusion, {
-                scale: 0.95,
-                opacity: 0,
-                duration: 0.2,
-              });
-            }
-          }
-        },
-      });
-
-      // --- Node animations (UNCHANGED, just scoped) ---
-      nodesRef.current.forEach((node, index) => {
-        const nextNode = nodesRef.current[index + 1];
-
-        gsap.timeline({
-          scrollTrigger: {
-            trigger: node,
-            start: 'top 70%',
-            endTrigger: nextNode ?? node,
-            end: nextNode ? 'top 60%' : 'bottom 50%',
-            toggleActions: 'play reverse play reverse',
-          },
-        }).fromTo(
-          node,
-          { opacity: 0, y: 30, scale: 1.05 },
-          { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: 'power3.out' }
-        );
-      });
-    });
-
-    return () => mm.revert();
-  }, []);
-
-
-
   return (
-    <section ref={sectionRef} className={`${styles.section} relative overflow-hidden mt-20`}>
+    <section className={`${styles.section} relative overflow-hidden`}>
       {/* Knot SVG */}
       <div 
-        data-aos='zoom-in'
-        data-aos-delay='95'
         className={styles.knotWrapper}>
         <svg
           width="372" 
@@ -148,123 +32,33 @@ export default function UnravelingFlow() {
           />
         </svg>
 
-        {/* Flow line */}
-        <svg className={styles.flowLine} viewBox="0 0 2 1000" preserveAspectRatio="none">
-            <path
-                ref={lineRef}
-                // Simplified path data: Starts at (1, 0) and ends at (1, 1000)
-                // This makes the vector top-to-bottom.
-                d="M35.0143 22.3687C-10.9857 -21.1314 66.5143 9.8686 60.0143 32.8687C53.5143 55.8688 21.5143 47.3687 9.51428 62.3687C-0.0857172 74.3687 -0.152384 98.3687 1.01428 108.869V1128.37" 
-                stroke="var(--accent)"
-                strokeWidth="2"
-                fill="none"
-            />
-        </svg>
       </div>
 
-      <h2 
-      data-aos="fade-up"
-      data-aos-delay='100'
-      className="
-        font-medium
-        text-4xl md:text-4xl lg:text-6xl
-        mt-10 mb-8
-        max-w-6xl
-        mx-auto sm:mx-0
-        text-center sm:text-left sm:ml-30
-        leading-tight">
-        MODERNIZATION SHOULD REDUCE RISK. <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">WE MAKE IT PRACTICAL.</span> 
-      </h2>
-
-      <p 
-      
-      data-aos='fade-up'
-      data-aos-delay='150'
-      className="
-        max-w-lg
-        mx-auto sm:mx-0
-        mb-8
-        text-center sm:text-left sm:ml-30
-      ">
-        Inside government and regulated organizations, technology rarely fails all at once. It slows,
-        fragments, and creates gaps between people, systems, compliance requirements, and service delivery.
-      </p>
-
-      <p 
-      data-aos='fade-up'
-      data-aos-delay='200'
-      className="
-        mb-20
-        max-w-lg
-        mx-auto sm:mx-0
-        text-center sm:text-left sm:ml-30
-      ">
-        <strong className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">WE STEP IN.</strong> Not to “add software,” but to align IT, workflows,
-        staffing, and compliance around how your organization actually operates.
-      </p>
-
-      <div className={styles.flowWrapper}>
-        
-
-        {/* Nodes */}
-        <div className={styles.nodes}>
-          <div
-            ref={(el) => { if (el) nodesRef.current[0] = el; }}
-            className={`${styles.node} ${styles.right}`}
-          >
-            <span className={styles.index}>01</span>
-            <h3>CONSOLIDATING SCATTERED SYSTEMS</h3>
-            <p>into secure, manageable operating environments.</p>
+      <div className="relative z-0 mx-auto max-w-7xl">
+        <p className="font-mono text-xs tracking-[0.12em] text-[var(--accent)]">01 / MODERNIZATION</p>
+        <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(18rem,0.92fr)] lg:items-end lg:gap-16">
+          <h2 className="max-w-4xl text-3xl font-semibold leading-[1.12] tracking-tight text-white text-pretty sm:text-4xl lg:text-5xl">
+            Modernization should reduce risk.
+            <span className="block text-[var(--accent)]">We make it practical.</span>
+          </h2>
+          <div className="max-w-xl space-y-4 text-base leading-7 text-slate-200">
+            <p>Inside government and regulated organizations, technology rarely fails all at once. It slows, fragments, and creates gaps between people, systems, compliance requirements, and service delivery.</p>
+            <p><strong className="font-semibold text-[var(--accent)]">We step in.</strong> Not to “add software,” but to align IT, workflows, staffing, and compliance around how your organization actually operates.</p>
           </div>
-
-          <div
-            ref={(el) => { if (el) nodesRef.current[1] = el; }}
-            className={`${styles.node} ${styles.left}`}
-          >
-            <span className={styles.index}>02</span>
-            <h3>REDUCING MANUAL WORK</h3>
-            <p>that slows teams and increases compliance risk.</p>
-          </div>
-
-          <div
-            
-            ref={(el) => { if (el) nodesRef.current[2] = el; }}
-            className={`${styles.node} ${styles.right}`}
-          >
-            <span className={styles.index}>03</span>
-            <h3>GUIDING SMART TECHNOLOGY DECISIONS</h3>
-            <p>before procurement, implementation, or risk grows harder to manage.</p>
-          </div>
-
-           <div
-            
-            ref={(el) => { if (el) nodesRef.current[3] = el; }}
-            className={`${styles.node} ${styles.left}`}
-          >
-            <span className={styles.index}>04</span>
-            <h3>INTRODUCING SECURE AUTOMATION</h3>
-            <p>where repeatable work needs consistency, auditability, and speed.</p>
-          </div>
-
-          <div
-            
-            ref={(el) => { if (el) nodesRef.current[4] = el; }}
-            className={`${styles.node} ${styles.right}`}
-          >
-            <span className={styles.index}>05</span>
-            <h3>STRENGTHENING SERVICE DELIVERY</h3>
-            <p>so requests, data, and decisions move through the right channels.</p>
-          </div>
-
         </div>
-      </div>
 
-      <p
-        data-aos='zoom-in'
-        data-aos-delay='125'
-        className='text-center text-black mb-10 text-3xl '>
-        Each solution looks different - because each mission, mandate, and operating environment is different.
-      </p>
+        <ol aria-label="Areas where Nova supports modernization" className="mt-10 grid gap-x-7 gap-y-6 border-y border-white/20 py-2 sm:grid-cols-2 xl:grid-cols-5">
+          {modernizationOutcomes.map((outcome, index) => (
+            <li key={outcome.title} className="min-w-0 border-l border-white/20 py-4 pl-4 first:border-l-0 first:pl-0">
+              <span className="font-mono text-xs tabular-nums text-[var(--accent)]">0{index + 1}</span>
+              <h3 className="mt-3 text-sm font-semibold leading-5 tracking-tight text-white">{outcome.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-slate-300">{outcome.detail}</p>
+            </li>
+          ))}
+        </ol>
+
+        <p className="mt-6 max-w-3xl text-base leading-7 text-slate-200">Each solution looks different—because each mission, mandate, and operating environment is different.</p>
+      </div>
 
     </section>
   );

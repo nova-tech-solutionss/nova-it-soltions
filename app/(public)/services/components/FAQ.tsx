@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Plus, Minus } from 'lucide-react';
@@ -22,7 +24,7 @@ const faqs: FAQItem[] = [
   },
   {
     question: 'What technologies do you work with?',
-    answer: 'We work with modern tech stacks including React, Next.js, Node.js, Python, AWS, Azure, PostgreSQL, MongoDB, and various AI/ML frameworks. We choose technologies based on your specific needs and scalability requirements.',
+    answer: 'Examples demonstrated in Nova’s current website implementation include React, Next.js, TypeScript, Tailwind CSS, Vercel hosting, and Resend for transactional email. Technology choices for each project depend on its requirements, existing systems, and operating constraints.',
   },
   {
     question: 'Can you integrate AI into existing systems?',
@@ -42,7 +44,7 @@ export function FAQ() {
       {faqs.map((faq, index) => (
         <motion.div
           key={index}
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: index * 0.1 }}

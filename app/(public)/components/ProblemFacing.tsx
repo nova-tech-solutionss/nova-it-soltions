@@ -5,17 +5,6 @@ import { motion, Variants } from 'framer-motion';
 import { ParticleField } from './ParticleField';
 import { GeometricShape } from './GeometricShape';
 
-const lineVariants: Variants = {
-  hidden: { scaleY: 0 },
-  visible: {
-    scaleY: 1,
-    transition: {
-      duration: 0.8,
-      ease: [0.22, 1, 0.36, 1], // easeOut cubic-bezier
-    },
-  },
-};
-
 const listItemVariants: Variants = {
   hidden: { opacity: 0, x: -6 },
   visible: {
@@ -69,7 +58,6 @@ export default function SystemReframeSection() {
           {/* Vertical Spine */}
           <div
             className="relative w-px bg-gradient-to-b from-transparent via-neutral-400/40 to-transparent origin-top"
-            data-aos='zoom-in'
           />
 
           {/* Content Column */}
@@ -77,7 +65,7 @@ export default function SystemReframeSection() {
             {/* BLOCK A — Problem Recognition */}
             <motion.div
               className="max-w-3xl"
-              initial="hidden"
+              initial={false}
               whileInView="visible"
               viewport={{ once: true, margin: '-80px' }}
             >
@@ -112,13 +100,13 @@ export default function SystemReframeSection() {
             {/* BLOCK B — Reframe */}
             <motion.div
               className="max-w-4xl"
-              initial="hidden"
+              initial={false}
               whileInView="visible"
               viewport={{ once: true, margin: '-120px' }}
               variants={fadeUpVariants}
             >
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-neutral-900 leading-[1.1]">
-                You don't need another disconnected IT project.
+                You don&apos;t need another disconnected IT project.
                 <br />
                 You need a technology partner built around your mission.
               </h2>
@@ -130,7 +118,7 @@ export default function SystemReframeSection() {
             {/* BLOCK C — Authority Close */}
             <motion.div
               className="max-w-2xl"
-              initial="hidden"
+              initial={false}
               whileInView="visible"
               viewport={{ once: true, margin: '-140px' }}
               variants={fadeUpVariants}

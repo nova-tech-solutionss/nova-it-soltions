@@ -1,4 +1,3 @@
-import { motion } from 'motion/react';
 import { ReactNode } from 'react';
 
 interface ButtonProps {
@@ -20,47 +19,29 @@ export function Button({
   className = '',
   type = 'button',
 }: ButtonProps) {
-  const baseStyles = 'inline-flex items-center justify-center transition-all rounded-lg relative overflow-hidden group';
+  const baseStyles = 'inline-flex min-h-11 items-center justify-center rounded-md font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-blue-800 disabled:cursor-not-allowed disabled:opacity-60';
   
   const variants = {
-    primary: `bg-gradient-to-r from-[#4E7BFF] to-[#6B8FFF] text-white hover:shadow-lg hover:shadow-[#4E7BFF]/30 ${
-      disabled ? 'opacity-50 cursor-not-allowed' : ''
-    }`,
-    secondary: `bg-white/5 text-blue-600 border border-[#4E7BFF]/20 hover:bg-white/10 hover:border-[#4E7BFF]/40 ${
-      disabled ? 'opacity-50 cursor-not-allowed' : ''
-    }`,
-    outline: `border-2 border-[#4E7BFF] text-[#4E7BFF] hover:bg-[#4E7BFF]/10 ${
-      disabled ? 'opacity-50 cursor-not-allowed' : ''
-    }`,
-    subtle: `text-[#A9B3C9] hover:text-white hover:bg-white/5 ${
-      disabled ? 'opacity-50 cursor-not-allowed' : ''
-    }`,
+    primary: 'bg-[#315fda] text-white hover:bg-blue-800',
+    secondary: 'border border-slate-500 bg-white text-slate-900 hover:bg-slate-100',
+    outline: 'border border-blue-800 bg-white text-blue-900 hover:bg-blue-50',
+    subtle: 'text-slate-700 hover:bg-slate-100 hover:text-slate-950',
   };
 
   const sizes = {
     sm: 'px-4 py-2 text-sm',
     md: 'px-6 py-3',
-    lg: 'px-8 py-4 text-lg',
+    lg: 'px-6 py-3 text-base',
   };
 
   return (
-    <motion.button
+    <button
       type={type}
       onClick={onClick}
       disabled={disabled}
-      whileHover={disabled ? {} : { scale: 1.02 }}
-      whileTap={disabled ? {} : { scale: 0.98 }}
       className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`}
     >
-      <span className="relative z-10">{children}</span>
-      {variant === 'primary' && !disabled && (
-        <motion.div
-          className="absolute inset-0 bg-white/10"
-          initial={{ x: '-100%' }}
-          whileHover={{ x: '100%' }}
-          transition={{ duration: 0.5 }}
-        />
-      )}
-    </motion.button>
+      {children}
+    </button>
   );
 }

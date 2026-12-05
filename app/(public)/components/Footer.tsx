@@ -6,8 +6,9 @@ import {
   Phone,
   MapPin,
   Clock3,
-  ShieldCheck,
 } from "lucide-react";
+import Link from "next/link";
+import AssessmentLink from "@/app/components/AssessmentLink";
 
 export default function Footer() {
   return (
@@ -20,7 +21,7 @@ export default function Footer() {
       <div className="absolute bottom-0 left-1/2 w-full -translate-x-1/2 pointer-events-none select-none hidden lg:block">
         <Image
           src="/images/footer_desktop.png"
-          alt="Government Building Skyline"
+          alt=""
           width={1600}
           height={260}
           className="w-full h-auto object-contain"
@@ -32,7 +33,7 @@ export default function Footer() {
       <div className="absolute bottom-0 left-1/2 w-full -translate-x-1/2 pointer-events-none select-none lg:hidden">
         <Image
           src="/images/footer_mobile.png"
-          alt="Government Building Skyline Mobile"
+          alt=""
           width={400}
           height={150}
           className="w-full h-auto object-contain"
@@ -63,36 +64,7 @@ export default function Footer() {
               </div>
             </div>
 
-            <p className="mt-6 text-sm leading-7 text-slate-600">
-              Secure, scalable, and innovative IT solutions built for modern
-              government and enterprise operations.
-            </p>
-
-            <div className="mt-6 flex items-center gap-4">
-              <a
-                href="#"
-                className="rounded-full border border-slate-300 p-2 transition hover:border-blue-500 hover:text-blue-600"
-              >
-                <span className="sr-only">LinkedIn</span>
-                in
-              </a>
-
-              <a
-                href="#"
-                className="rounded-full border border-slate-300 p-2 transition hover:border-blue-500 hover:text-blue-600"
-              >
-                <span className="sr-only">Facebook</span>
-                f
-              </a>
-
-              <a
-                href="#"
-                className="rounded-full border border-slate-300 p-2 transition hover:border-blue-500 hover:text-blue-600"
-              >
-                <span className="sr-only">Email</span>
-                @
-              </a>
-            </div>
+            <p className="mt-6 text-sm leading-7 text-slate-600">Technology consulting, software, automation, and technical staffing for government and enterprise operations.</p>
           </div>
 
           {/* Company */}
@@ -102,22 +74,10 @@ export default function Footer() {
             </h3>
 
             <ul className="mt-5 space-y-3 text-sm">
-              {[
-                "About Us",
-                "Services",
-                "Careers",
-                "News & Insights",
-                "Contact",
-              ].map((item) => (
-                <li key={item}>
-                  <a
-                    href="#"
-                    className="transition hover:text-blue-600"
-                  >
-                    {item}
-                  </a>
-                </li>
-              ))}
+              <li><Link href="/about" className="transition hover:text-blue-600">About us</Link></li>
+              <li><Link href="/services" className="transition hover:text-blue-600">Services</Link></li>
+              <li><AssessmentLink className="transition hover:text-blue-600">Free IT readiness assessment</AssessmentLink></li>
+              <li><a href="mailto:info@novateam.team" className="transition hover:text-blue-600">Email Nova</a></li>
             </ul>
           </div>
 
@@ -128,46 +88,22 @@ export default function Footer() {
             </h3>
 
             <ul className="mt-5 space-y-3 text-sm">
-              {[
-                "IT Modernization",
-                "Cybersecurity",
-                "Cloud Solutions",
-                "Data Analytics",
-                "Managed IT Services",
-              ].map((item) => (
-                <li key={item}>
-                  <a
-                    href="#"
-                    className="transition hover:text-blue-600"
-                  >
-                    {item}
-                  </a>
-                </li>
-              ))}
+              <li><AssessmentLink href="service=modernization" className="transition hover:text-blue-600">IT modernization</AssessmentLink></li>
+              <li><AssessmentLink href="service=automation" className="transition hover:text-blue-600">Workflow automation</AssessmentLink></li>
+              <li><AssessmentLink href="service=software" className="transition hover:text-blue-600">Custom software</AssessmentLink></li>
+              <li><AssessmentLink href="service=staffing" className="transition hover:text-blue-600">Technical staffing</AssessmentLink></li>
             </ul>
           </div>
 
-          {/* Certifications */}
+          {/* Direct contact */}
           <div>
             <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-900">
-              Certifications
+              Talk to Nova
             </h3>
 
             <div className="mt-5 space-y-4 text-sm">
-              <div className="flex items-center gap-3">
-                <ShieldCheck className="h-5 w-5 text-blue-600 flex-shrink-0" />
-                <span>SAM.gov Registered</span>
-              </div>
-
-              <div className="flex items-center gap-3">
-                <ShieldCheck className="h-5 w-5 text-blue-600 flex-shrink-0" />
-                <span>UEI Verified</span>
-              </div>
-
-              <div className="flex items-center gap-3">
-                <ShieldCheck className="h-5 w-5 text-blue-600 flex-shrink-0" />
-                <span>ISO 27001 Ready</span>
-              </div>
+              <p className="leading-6 text-slate-600">Prefer a conversation? Contact the team directly.</p>
+              <AssessmentLink href="industry=government" className="inline-flex min-h-11 items-center font-semibold text-blue-800 underline underline-offset-4">Government readiness assessment</AssessmentLink>
             </div>
           </div>
 
@@ -180,12 +116,17 @@ export default function Footer() {
             <div className="mt-5 space-y-5 text-sm">
               <div className="flex gap-3">
                 <Phone className="mt-0.5 h-4 w-4 text-blue-600" />
-                <span>(919) 351-5040</span>
+                <a href="tel:+19193515040" className="hover:text-blue-700">(919) 351-5040</a>
               </div>
 
               <div className="flex gap-3">
                 <Mail className="mt-0.5 h-4 w-4 text-blue-600" />
-                <span>info@novateam.team</span>
+                <a href="mailto:info@novateam.team" className="break-all hover:text-blue-700">info@novateam.team</a>
+              </div>
+
+              <div className="flex gap-3">
+                <Mail className="mt-0.5 h-4 w-4 text-blue-600" />
+                <a href="mailto:proposals@novateam.team" className="break-all hover:text-blue-700">proposals@novateam.team</a>
               </div>
 
               <div className="flex gap-3">
@@ -210,17 +151,7 @@ export default function Footer() {
           <p>© 2026 Nova IT Solutions. All rights reserved.</p>
 
           <div className="flex flex-wrap items-center gap-6">
-            <a href="#" className="hover:text-blue-600">
-              Privacy Policy
-            </a>
-
-            <a href="#" className="hover:text-blue-600">
-              Terms of Service
-            </a>
-
-            <a href="#" className="hover:text-blue-600">
-              Sitemap
-            </a>
+            <Link href="/privacy" className="hover:text-blue-600">Assessment privacy</Link>
           </div>
         </div>
       </div>

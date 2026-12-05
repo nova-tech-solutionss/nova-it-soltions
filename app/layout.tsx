@@ -1,15 +1,11 @@
 // app/layout.tsx
 import './globals.css'
-import Script from 'next/script'
-
+import MotionProvider from './components/MotionProvider'
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" >
-      {/*For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life. John 3:16 */}
-      <head>
-        <Script src='javascripts/jeeva.js' strategy="beforeInteractive"></Script>
-      </head>
-      <body className="h-full">{children}</body>
+    <html lang="en">
+      <head><link rel="preload" href="/fonts/satoshi/Fonts/WEB/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" /></head>
+      <body className="h-full"><MotionProvider>{children}</MotionProvider></body>
     </html>
   )
 }

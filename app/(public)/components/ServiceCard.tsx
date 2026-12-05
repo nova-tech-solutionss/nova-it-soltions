@@ -14,7 +14,7 @@ interface ServiceCardProps {
 export function ServiceCard({ icon, title, description, features, delay = 0, onClick }: ServiceCardProps) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 40 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.6, delay }}

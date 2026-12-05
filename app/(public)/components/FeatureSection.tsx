@@ -1,8 +1,6 @@
 'use client';
-import React, {useEffect, useState, useRef} from 'react';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faSlack, faFacebook, faStripe, faGoogle } from "@fortawesome/free-brands-svg-icons";
-import { faCalendar, faArrowUp, faPlus, faMinus, faCogs, faFileAlt, faPuzzlePiece,
+import { faCogs, faFileAlt, faPuzzlePiece,
   faChartLine, faUserShield, faUsers
  } from "@fortawesome/free-solid-svg-icons";
 
@@ -22,7 +20,7 @@ export default function FeatureSection() {
     },
     {
       icon: faUserShield,
-      title: "Compliance-Ready Security",
+      title: "Security Controls & Documentation",
       description: "Support role-based access, secure data handling, documentation, and alignment with regulated operating requirements."
     },
     {
@@ -56,19 +54,21 @@ export default function FeatureSection() {
         </h2>
       </div>
 
-      <div className="max-w-7xl mx-auto mt-10">
+      <div className="mx-auto mt-10 max-w-6xl px-6">
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 gap-x-12 md:grid-cols-2">
           {features.map((feature, idx) => (
             <div
               key={idx}
-              className="bg-white border border-[#4E7BFF]/10 hover:border-[#4E7BFF]/30 transition-all rounded-xl p-6 flex flex-col items-start"
+              className="flex items-start gap-4 border-t border-slate-200 py-6 text-left"
             >
-              <div className="bg-gray-100 p-4 rounded-md mb-4 shadow-md">
-                <FontAwesomeIcon icon={feature.icon} className="text-blue-600 w-6 h-6 text-xl" />
+              <div className="pt-1 text-blue-800">
+                <FontAwesomeIcon icon={feature.icon} className="h-5 w-5" aria-hidden="true" />
               </div>
-              <h3 className="text-xl font-semibold text-gray-800 mb-2 mt-4">{feature.title}</h3>
-              <p className="text-sm text-gray-600">{feature.description}</p>
+              <div>
+                <h3 className="mb-2 text-lg font-semibold text-slate-950">{feature.title}</h3>
+                <p className="text-sm leading-6 text-slate-700">{feature.description}</p>
+              </div>
             </div>
           ))}
         </div>

@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import NavBar from "../components/NavBar";
-import Footer from "../components/Footer";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import '@fortawesome/fontawesome-svg-core/styles.css';
 import Script from "next/script";
-import AOSInit from "../components/AOSProvider";
+import Footer from "./components/Footer";
 config.autoAddCss = false;
 
 
 
 export const metadata: Metadata = {
-  title: "Nova IT Solutions: AI-Powered Smart Business Operating System ",
-  description: "Nova IT Solutions is a Digital Transformation Agency, AI-driven business that combines task automation, analytics, and more.",
+  metadataBase: new URL("https://nova-it-solutions.vercel.app"),
+  title: { default: "Nova IT Solutions | Technology Consulting", template: "%s | Nova IT Solutions" },
+  description: "Technology consulting, custom software, workflow automation, and technical staffing for government and enterprise organizations.",
+  alternates: { canonical: "/" },
+  openGraph: { siteName: "Nova IT Solutions", locale: "en_US", type: "website", images: ["/images/second_hero_background.png"] },
   verification: {
     google: "bUwM0nGN1XOLiYGx9iTCNlNYfCCWJofBLwj9_nzKHoY",
   },
@@ -37,9 +39,10 @@ export default function PublicLayout({
           gtag('config', 'G-5WN9CP1ND8');
         `}
       </Script>
-      <AOSInit />
+      <a href="#main-content" className="skip-link">Skip to main content</a>
       <NavBar />
       {children}
+      <Footer />
     </>
   );
 }
