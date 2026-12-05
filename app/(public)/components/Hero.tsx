@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { Button } from './Button';
 import { useRouter } from 'next/navigation';
 import { getAssessmentHref } from '@/lib/attribution';
+import  CalButton  from '@/app/components/CalFrame';
 
 
 export default function HeroSection() {
@@ -54,8 +55,8 @@ export default function HeroSection() {
             >
               Start Free Assessment
             </Button>
-            <a href="mailto:info@novateam.team?subject=Strategy%20call%20with%20Nova" onClick={() => window.gtag?.('event', 'strategy_call_clicked')} className="inline-flex min-h-12 items-center justify-center border border-slate-500 bg-white/70 px-5 text-base font-semibold text-slate-900 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-blue-800">Request a Strategy Call</a>
-          </div>
+            <CalButton />
+           </div>
 
           {/* Trust Logos */}
           <div className="relative">

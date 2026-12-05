@@ -1,5 +1,5 @@
 import { Button } from './Button';
-
+import CalButton from '@/app/components/CalFrame';
 interface CTASectionProps {
   title: string;
   description: string;
@@ -32,13 +32,8 @@ export function CTASection({ title, description, primaryButton, secondaryButton 
             </Button>
           )}
           {secondaryButton && (
-            <Button
-              variant="outline"
-              size="lg"
-              onClick={secondaryButton.onClick}
-            >
-              {secondaryButton.text}
-            </Button>
+            <CalButton />
+              
           )}
         </div>
       </div>

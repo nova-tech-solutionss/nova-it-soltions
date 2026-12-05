@@ -18,8 +18,8 @@ export default function CalButton() {
   }, [])
   return <button data-cal-namespace="30min"
     data-cal-link="eduardo-mw8tjf/30min"
-    
+    className="inline-flex min-h-12 items-center justify-center border border-slate-500 bg-white/70 px-5 text-base font-semibold text-slate-900 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-blue-800"
     data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
-  >Click me</button>;
+  >Request a Strategy Call</button>;
 };
-  
+
