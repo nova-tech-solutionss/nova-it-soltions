@@ -1,0 +1,16 @@
+# robots.txt draft: preserves the observed current crawl policy.
+User-agent: *
+Allow: /
+Sitemap: https://CONFIRM-CANONICAL-DOMAIN/sitemap.xml
+
+# Optional /llms.txt draft (publish as a separate file, not in robots.txt):
+# # Nova IT Solutions
+# > Technology consulting and delivery for software, IT operations, automation, and staffing.
+#
+# ## Main pages
+# - [Services](https://CONFIRM-CANONICAL-DOMAIN/services): Service areas and delivery approach.
+# - [IT Readiness Assessment](https://CONFIRM-CANONICAL-DOMAIN/assessment): A short assessment for organizational technology needs.
+# - [Case studies](https://CONFIRM-CANONICAL-DOMAIN/case-studies): External industry case studies attributed to their original publishers; these are not Nova client engagements.
+# - [About](https://CONFIRM-CANONICAL-DOMAIN/about): Company and team information.
+#
+# Confirm the canonical domain and all summaries before publishing.

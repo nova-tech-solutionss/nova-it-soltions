@@ -1,0 +1,28 @@
+{
+  "url": "https://nova-it-solutions.vercel.app/",
+  "checked_date": "2026-12-05",
+  "robots_url": "https://nova-it-solutions.vercel.app/robots.txt",
+  "robots_status": "ok",
+  "robots_text": "User-agent: *\\nAllow: /\\nSitemap: https://nova-it-solutions.vercel.app/sitemap.xml",
+  "sitemap_index": "https://nova-it-solutions.vercel.app/sitemap.xml",
+  "child_sitemaps": ["https://nova-it-solutions.vercel.app/sitemap-0.xml"],
+  "sitemap_urls": 12,
+  "urls": [
+    "https://nova-it-solutions.vercel.app/",
+    "https://nova-it-solutions.vercel.app/about",
+    "https://nova-it-solutions.vercel.app/case-studies",
+    "https://nova-it-solutions.vercel.app/case-studies/ai-financial-services",
+    "https://nova-it-solutions.vercel.app/case-studies/cloud-infrastructure",
+    "https://nova-it-solutions.vercel.app/case-studies/enterprise-modernization",
+    "https://nova-it-solutions.vercel.app/case-studies/government-automation",
+    "https://nova-it-solutions.vercel.app/case-studies/government-modernization",
+    "https://nova-it-solutions.vercel.app/case-studies/scalable-web-engineering",
+    "https://nova-it-solutions.vercel.app/privacy",
+    "https://nova-it-solutions.vercel.app/services",
+    "https://nova-it-solutions.vercel.app/assessment"
+  ],
+  "additional_route_check": {
+    "url": "https://nova-it-solutions.vercel.app/contact",
+    "result": "one redirect to /assessment, final HTTP 200; not in sitemap or internal static links"
+  }
+}
