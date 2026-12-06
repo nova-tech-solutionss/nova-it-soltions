@@ -4,6 +4,7 @@ import TrackedStrategyLink from "@/app/components/TrackedStrategyLink";
 import { FAQ } from "./components/FAQ";
 import ServiceShowcase from "./ServiceShowcase";
 import ClientFirstMethodology from "../components/ClientFirstMethodology";
+import { capabilities } from "@/lib/capabilities";
 
 export default function ServicesPage() {
   return (
@@ -20,6 +21,13 @@ export default function ServicesPage() {
       </section>
 
       <ServiceShowcase />
+
+      <section aria-labelledby="service-capabilities-title" className="border-b border-slate-200 bg-white px-5 py-10 sm:px-8 sm:py-12 lg:px-12">
+        <div className="mx-auto grid max-w-7xl gap-5 md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] md:items-start md:gap-12">
+          <div><p className="mb-2 text-sm font-semibold text-blue-800">Technical capabilities</p><h2 id="service-capabilities-title" className="text-2xl font-semibold tracking-tight text-slate-950">Explore the engineering disciplines behind our services.</h2><p className="mt-3 text-sm leading-6 text-slate-700">See the technical practices and delivery areas that can support your project.</p></div>
+          <ul className="grid gap-x-6 divide-y divide-slate-200 border-y border-slate-200 sm:grid-cols-2 sm:divide-y-0">{capabilities.map((capability) => <li key={capability.slug} className="border-b border-slate-200 py-3 last:border-b-0"><Link href={`/capabilities/${capability.slug}`} className="inline-flex min-h-11 items-center text-sm font-semibold text-blue-800 underline decoration-slate-300 underline-offset-4 hover:text-blue-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">{capability.name}</Link></li>)}</ul>
+        </div>
+      </section>
 
       <section aria-labelledby="services-insights-title" className="border-y border-slate-200 bg-slate-50 px-5 py-10 sm:px-8 lg:px-12">
         <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
