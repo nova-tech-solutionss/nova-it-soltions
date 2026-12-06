@@ -34,8 +34,9 @@ export function saveCampaignAttribution(search: string): CampaignAttribution {
 export function getAssessmentHref(context = "", search = ""): string {
   const params = new URLSearchParams();
   if (context) {
-    const [key, rawValue] = context.split("=");
-    if (["industry", "service"].includes(key) && rawValue) params.set(key, rawValue);
+    for (const [key, rawValue] of new URLSearchParams(context)) {
+      if (["industry", "service"].includes(key) && rawValue) params.set(key, rawValue);
+    }
   }
   const campaign = saveCampaignAttribution(search);
   for (const [key, value] of Object.entries(campaign)) if (value) params.set(key, value);

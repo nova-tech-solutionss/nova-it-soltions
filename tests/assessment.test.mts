@@ -40,6 +40,7 @@ test("preselects a relevant industry answer while preserving organization contex
 
 test("assessment entry URLs retain allowlisted campaign attribution and context", () => {
   assert.equal(getAssessmentHref("industry=healthcare", "?utm_source=linkedin&utm_medium=organic&utm_campaign=it_readiness&unsafe=ignore"), "/assessment?industry=healthcare&utm_source=linkedin&utm_medium=organic&utm_campaign=it_readiness");
+  assert.equal(getAssessmentHref("service=modernization&industry=government"), "/assessment?service=modernization&industry=government");
 });
 
 test("recommendations respond to the selected challenge and technology maturity", () => {

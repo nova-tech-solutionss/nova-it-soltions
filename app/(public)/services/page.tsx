@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AssessmentLink from "@/app/components/AssessmentLink";
 import TrackedStrategyLink from "@/app/components/TrackedStrategyLink";
 import { FAQ } from "./components/FAQ";
@@ -19,6 +20,13 @@ export default function ServicesPage() {
       </section>
 
       <ServiceShowcase />
+
+      <section aria-labelledby="services-insights-title" className="border-y border-slate-200 bg-slate-50 px-5 py-10 sm:px-8 lg:px-12">
+        <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+          <div><p className="mb-2 text-sm font-semibold text-blue-800">Insights &amp; Resources</p><h2 id="services-insights-title" className="text-xl font-semibold tracking-tight text-slate-950">Planning a modernization effort?</h2><p className="mt-2 max-w-3xl text-sm leading-6 text-slate-700">Explore practical guidance for government modernization, automation, integration and secure software delivery.</p></div>
+          <Link href="/insights" className="inline-flex min-h-11 items-center font-semibold text-blue-800 underline decoration-slate-300 underline-offset-4 hover:text-blue-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Visit Insights</Link>
+        </div>
+      </section>
 
       <ClientFirstMethodology />
 
