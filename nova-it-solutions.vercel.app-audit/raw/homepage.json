@@ -1,0 +1,360 @@
+{
+  "file": "homepage.html",
+  "http_status": 200,
+  "title": "Nova IT Solutions | Technology Consulting",
+  "title_len": 41,
+  "meta_description": "Technology consulting, custom software, workflow automation, and technical staffing for government and enterprise organizations.",
+  "description_len": 128,
+  "canonical": "https://nova-it-solutions.vercel.app",
+  "robots_meta": null,
+  "og_title": "Nova IT Solutions | Technology Consulting",
+  "og_description": "Technology consulting, custom software, workflow automation, and technical staffing for government and enterprise organizations.",
+  "h1_count": 1,
+  "h1_text": "Secure IT, software, and staffing for mission-critical operations",
+  "heading_counts": {
+    "h1": 1,
+    "h2": 14,
+    "h3": 43,
+    "h4": 17,
+    "h5": 0,
+    "h6": 0
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Secure IT, software, and staffing for mission-critical operations"
+    },
+    {
+      "level": 2,
+      "text": "Modernization should reduce risk. We make it practical."
+    },
+    {
+      "level": 3,
+      "text": "Consolidating scattered systems"
+    },
+    {
+      "level": 3,
+      "text": "Reducing manual work"
+    },
+    {
+      "level": 3,
+      "text": "Guiding technology decisions"
+    },
+    {
+      "level": 3,
+      "text": "Introducing secure automation"
+    },
+    {
+      "level": 3,
+      "text": "Strengthening service delivery"
+    },
+    {
+      "level": 2,
+      "text": "You don't need another disconnected IT project. You need a technology partner built around your mission."
+    },
+    {
+      "level": 2,
+      "text": "We listen first."
+    },
+    {
+      "level": 2,
+      "text": "Make the systems and the work fit together."
+    },
+    {
+      "level": 2,
+      "text": "Connect the work around the systems you already have"
+    },
+    {
+      "level": 3,
+      "text": "Existing environment"
+    },
+    {
+      "level": 3,
+      "text": "Integration & workflow"
+    },
+    {
+      "level": 3,
+      "text": "Coordinated operations"
+    },
+    {
+      "level": 3,
+      "text": "Existing environment"
+    },
+    {
+      "level": 3,
+      "text": "Integration & workflow"
+    },
+    {
+      "level": 3,
+      "text": "Coordinated operations"
+    },
+    {
+      "level": 3,
+      "text": "Systems"
+    },
+    {
+      "level": 3,
+      "text": "Workflows"
+    },
+    {
+      "level": 3,
+      "text": "People"
+    },
+    {
+      "level": 2,
+      "text": "Technology expertise. Connected by design."
+    },
+    {
+      "level": 3,
+      "text": "An application around a defined workflow"
+    },
+    {
+      "level": 4,
+      "text": "Experience"
+    },
+    {
+      "level": 4,
+      "text": "Application services"
+    },
+    {
+      "level": 4,
+      "text": "Application data"
+    },
+    {
+      "level": 3,
+      "text": "A connected view of the tools."
+    },
+    {
+      "level": 4,
+      "text": "0 1 Frontend & Mobile Development"
+    },
+    {
+      "level": 4,
+      "text": "0 2 Backend & API Engineering"
+    },
+    {
+      "level": 4,
+      "text": "0 3 Database & Data Engineering"
+    },
+    {
+      "level": 4,
+      "text": "0 4 Cloud & Infrastructure"
+    },
+    {
+      "level": 4,
+      "text": "0 5 DevOps & CI/CD"
+    },
+    {
+      "level": 4,
+      "text": "0 6 Artificial Intelligence & Automation"
+    },
+    {
+      "level": 4,
+      "text": "0 7 Enterprise Systems & Business Integrations"
+    },
+    {
+      "level": 2,
+      "text": "Start by understanding the work. Then shape how technology supports it."
+    },
+    {
+      "level": 3,
+      "text": "Listen & Understand"
+    },
+    {
+      "level": 3,
+      "text": "Discover & Evaluate"
+    },
+    {
+      "level": 3,
+      "text": "Architect & Design"
+    },
+    {
+      "level": 3,
+      "text": "Engineer & Integrate"
+    },
+    {
+      "level": 3,
+      "text": "Validate & Deploy"
+    },
+    {
+      "level": 3,
+      "text": "Monitor & Evolve"
+    },
+    {
+      "level": 3,
+      "text": "A repeatable path from source to operation."
+    },
+    {
+      "level": 4,
+      "text": "COMMIT"
+    },
+    {
+      "level": 4,
+      "text": "VALIDATE"
+    },
+    {
+      "level": 4,
+      "text": "TEST"
+    },
+    {
+      "level": 4,
+      "text": "BUILD"
+    },
+    {
+      "level": 4,
+      "text": "DEPLOY"
+    },
+    {
+      "level": 4,
+      "text": "MONITOR"
+    },
+    {
+      "level": 2,
+      "text": "IT services built for regulated work"
+    },
+    {
+      "level": 3,
+      "text": "IT Services & Automation"
+    },
+    {
+      "level": 3,
+      "text": "Custom Software & IT Systems"
+    },
+    {
+      "level": 3,
+      "text": "IT Staffing & Compliance"
+    },
+    {
+      "level": 2,
+      "text": "Real challenges. Real technology. Measurable outcomes."
+    },
+    {
+      "level": 3,
+      "text": "Modernizing critical government infrastructure"
+    },
+    {
+      "level": 3,
+      "text": "Transforming manual government operations"
+    },
+    {
+      "level": 3,
+      "text": "Connecting AI with financial operations"
+    },
+    {
+      "level": 2,
+      "text": "Is your organization ready for its next stage of modernization?"
+    },
+    {
+      "level": 2,
+      "text": "Practical Capabilities for Secure Operations"
+    },
+    {
+      "level": 3,
+      "text": "Workflow Automation"
+    },
+    {
+      "level": 3,
+      "text": "Operational Dashboards"
+    },
+    {
+      "level": 3,
+      "text": "Security Controls & Documentation"
+    },
+    {
+      "level": 3,
+      "text": "Case & Request Tracking"
+    },
+    {
+      "level": 3,
+      "text": "Secure Document Handling"
+    },
+    {
+      "level": 3,
+      "text": "Custom Toolkits by Mission"
+    },
+    {
+      "level": 4,
+      "text": "Why Choose Nova IT Solutions"
+    },
+    {
+      "level": 2,
+      "text": "We bring technology, operations, and staffing together around your mission."
+    },
+    {
+      "level": 3,
+      "text": "Responsive Delivery"
+    },
+    {
+      "level": 3,
+      "text": "Compliance-Minded"
+    },
+    {
+      "level": 3,
+      "text": "Mission-Focused"
+    },
+    {
+      "level": 3,
+      "text": "Technical Talent"
+    },
+    {
+      "level": 2,
+      "text": "Make your next technology decision with clarity"
+    },
+    {
+      "level": 2,
+      "text": "NOVA"
+    },
+    {
+      "level": 3,
+      "text": "Company"
+    },
+    {
+      "level": 3,
+      "text": "Solutions"
+    },
+    {
+      "level": 3,
+      "text": "Talk to Nova"
+    },
+    {
+      "level": 3,
+      "text": "Contact"
+    }
+  ],
+  "jsonld_blocks": 0,
+  "images": 85,
+  "images_missing_alt_attr": 0,
+  "images_empty_alt": 83,
+  "links": [
+    "#main-content",
+    "/",
+    "/services",
+    "/case-studies",
+    "/about",
+    "/services",
+    "/case-studies",
+    "/about",
+    "/services",
+    "/services",
+    "/services",
+    "/case-studies/government-modernization",
+    "/case-studies/government-automation",
+    "/case-studies/ai-financial-services",
+    "/case-studies",
+    "/about",
+    "/services",
+    "/case-studies",
+    "/assessment",
+    "mailto:info@novateam.team",
+    "/assessment?service=modernization",
+    "/assessment?service=automation",
+    "/assessment?service=software",
+    "/assessment?service=staffing",
+    "/assessment?industry=government",
+    "tel:+19193515040",
+    "mailto:info@novateam.team",
+    "mailto:proposals@novateam.team",
+    "/privacy"
+  ],
+  "visible_text_sample": "Nova IT Solutions | Technology Consulting Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Modern IT consulting for regulated organizations Secure IT, software, and staffing for mission-critical operations We design, build, and support technology systems for regulated organizations , including government teams and public-sector partners. From custom software and managed IT services to technical staffing and compliance support, we help teams modernize without losing control. Start Free Assessment Request a Strategy Call Supporting organizations across Government Healthcare Legal and finance Operations 01 / MODERNIZATION Modernization should reduce risk. We make it practical. Inside government and regulated organizations, technology rarely fails all at once. It slows, fragments, and creates gaps between people, systems, compliance requirements, and service delivery. We step in. Not to “add software,” but to align IT, workflows, staffing, and compliance around how your organization actually operates. 0 1 Consolidating scattered systems Into secure, manageable operating environments. 0 2 Red"
+}

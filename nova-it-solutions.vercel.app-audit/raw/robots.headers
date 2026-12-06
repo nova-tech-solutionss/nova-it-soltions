@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="robots.txt"
+content-type: text/plain; charset=utf-8
+date: Sat, 05 Dec 2026 23:58:36 GMT
+etag: "3d31988f673eb8163bc720660c825dfe"
+last-modified: Sat, 05 Dec 2026 23:58:36 GMT
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-matched-path: /robots.txt
+x-vercel-cache: MISS
+x-vercel-id: iad1::l82kd-1796515116054-7c8c899e8887
+content-length: 97
+

@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="sitemap-0.xml"
+content-type: application/xml
+date: Sat, 05 Dec 2026 23:58:55 GMT
+etag: "4bf8209402a2b6ca4566f91a782e3c14"
+last-modified: Sat, 05 Dec 2026 23:58:55 GMT
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-matched-path: /sitemap-0.xml
+x-vercel-cache: MISS
+x-vercel-id: iad1::wbqq2-1796515135106-7f7a9390dfab
+content-length: 2518
+

@@ -1,0 +1,1757 @@
+{
+  "method": "Manual bounded fetch of every URL listed in the site's sitemap-0.xml after checking robots.txt; bundled claude-seo crawler was unavailable.",
+  "pages_crawled": 12,
+  "html_pages": 12,
+  "sitemap_urls": 12,
+  "crawl_complete_for_sitemap": true,
+  "crawl_complete": false,
+  "coverage_note": "All sitemap URLs were fetched and internal static links were enumerated; the bundled BFS crawler was unavailable, so unsitemap-linked pages and dynamic routes were not exhaustively discovered.",
+  "errors_count": 0,
+  "robots_status": "ok",
+  "crawl_blocked_reason": null,
+  "truncated": false,
+  "pages": [
+    {
+      "file": "about.html",
+      "http_status": 200,
+      "title": "About | Nova IT Solutions",
+      "title_len": 25,
+      "meta_description": "Learn how Nova IT Solutions aligns software, IT operations, staffing, and compliance considerations around organizational needs.",
+      "description_len": 128,
+      "canonical": "https://nova-it-solutions.vercel.app/about",
+      "robots_meta": null,
+      "og_title": "About Nova IT Solutions",
+      "og_description": "Learn how Nova IT Solutions aligns software, IT operations, staffing, and compliance considerations around organizational needs.",
+      "h1_count": 1,
+      "h1_text": "Transforming Businesses Through Technology",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 5,
+        "h3": 9,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Transforming Businesses Through Technology"
+        },
+        {
+          "level": 2,
+          "text": "Our Mission"
+        },
+        {
+          "level": 2,
+          "text": "Our Vision"
+        },
+        {
+          "level": 3,
+          "text": "Our Values"
+        },
+        {
+          "level": 3,
+          "text": "Results-Driven"
+        },
+        {
+          "level": 3,
+          "text": "Innovation First"
+        },
+        {
+          "level": 3,
+          "text": "Security & Trust"
+        },
+        {
+          "level": 3,
+          "text": "Client Partnership"
+        },
+        {
+          "level": 2,
+          "text": "Eduardo Fajardo"
+        },
+        {
+          "level": 2,
+          "text": "Discuss the needs behind your next project"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 4,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 3,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "About | Nova IT Solutions Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started About Us Transforming Businesses Through Technology We're a team of engineers, designers, and strategists passionate about building technology solutions that drive real business value. Our Mission To empower businesses with cutting-edge technology solutions that drive growth, efficiency, and innovation. We believe every organization deserves access to enterprise-grade software and AI capabilities, regardless of size. Our Vision To be the most trusted technology partner for businesses across America, recognized for excellence in AI innovation, software craftsmanship, and client success. We envision a future where technology seamlessly amplifies human potential. Our Values These principles guide every decision we make and every solution we build. Results-Driven We define success with each organization around the operational outcome the work should support. Innovation First We select tools and approaches to fit the requirements, systems, and constraints of each project. Security & Trust Security requirements and clea"
+    },
+    {
+      "file": "assessment.html",
+      "http_status": 200,
+      "title": "Free IT Readiness Assessment | Nova IT Solutions",
+      "title_len": 48,
+      "meta_description": "Identify technology gaps and operational bottlenecks with a short, personalized IT readiness assessment for your organization.",
+      "description_len": 126,
+      "canonical": "https://nova-it-solutions.vercel.app/assessment",
+      "robots_meta": null,
+      "og_title": "Free IT Readiness Assessment | Nova IT Solutions",
+      "og_description": "Identify technology gaps and operational bottlenecks with a short, personalized IT readiness assessment.",
+      "h1_count": 1,
+      "h1_text": "Find a clear next step for your technology.",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 2,
+        "h3": 5,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Find a clear next step for your technology."
+        },
+        {
+          "level": 2,
+          "text": "Is your organization ready for its next stage of modernization?"
+        },
+        {
+          "level": 3,
+          "text": "A clear starting point"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 4,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 3,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "mailto:info@novateam.team?subject=Strategy%20call%20about%20technology%20modernization",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Free IT Readiness Assessment | Nova IT Solutions Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Nova IT Solutions · Organization readiness Find a clear next step for your technology. Answer a few questions about your systems, operations, and priorities. You will see relevant recommendations before we ask for contact details. Prefer a conversation? Email Nova Free IT readiness assessment Is your organization ready for its next stage of modernization? Identify technology gaps, operational bottlenecks, and opportunities for secure automation. Your answers shape practical recommendations for your organization. About 60 seconds Personalized recommendations No obligation NOVA · IT READINESS A clear starting point Illustrative preview EXAMPLE RECOMMENDATION Workflow automation For a team looking to reduce repeated approvals and handoffs. Why it fits Connect the steps and rules that shape a recurring workflow. A practical next step Map one process, including approvals and exceptions. Example only. Your recommendations change with your answers. Start my free assessment No confidential, patient,"
+    },
+    {
+      "file": "case-studies-ai-financial-services.html",
+      "http_status": 200,
+      "title": "AI integration in financial services | Morgan Stanley industry case study | Nova",
+      "title_len": 80,
+      "meta_description": "Learn from OpenAI's reported Morgan Stanley deployment of AI knowledge retrieval, meeting assistance and evaluation controls.",
+      "description_len": 125,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/ai-financial-services",
+      "robots_meta": null,
+      "og_title": "AI integration in financial services | Morgan Stanley industry case study | Nova",
+      "og_description": "Learn from OpenAI's reported Morgan Stanley deployment of AI knowledge retrieval, meeting assistance and evaluation controls.",
+      "h1_count": 1,
+      "h1_text": "Connecting AI with financial operations",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 7,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Connecting AI with financial operations"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Knowledge assistant"
+        },
+        {
+          "level": 3,
+          "text": "Meeting follow-up"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 5,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 4,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://openai.com/index/morgan-stanley/",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies",
+        "/assessment?service=automation",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "AI integration in financial services | Morgan Stanley industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / Morgan Stanley CS-03 / AI AND REGULATED INDUSTRIES Connecting AI with financial operations Financial advisors gained access to internal knowledge and meeting follow-up assistance through AI tools supported by evaluation and human review. Morgan Stanley / Financial services / Published by OpenAI Publisher-reported outcome Over 98% adoption among wealth management advisor teams Adoption is not an accuracy measure. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: OpenAI customer story Over 98% adoption among wealth management advisor teams Adoption is not an accuracy measure. 100,000 documents in the retrieval corpus The customer account describes answers across this corpus; it is not a search-time metric. 20% → 80% document access OpenAI reports document access rose from 20% to 80%; this is not an "
+    },
+    {
+      "file": "case-studies-cloud-infrastructure.html",
+      "http_status": 200,
+      "title": "Cloud infrastructure and DevOps | CAFU industry case study | Nova",
+      "title_len": 65,
+      "meta_description": "Explore AWS-reported CAFU results from microservices, managed Kubernetes and standardized application delivery.",
+      "description_len": 111,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/cloud-infrastructure",
+      "robots_meta": null,
+      "og_title": "Cloud infrastructure and DevOps | CAFU industry case study | Nova",
+      "og_description": "Explore AWS-reported CAFU results from microservices, managed Kubernetes and standardized application delivery.",
+      "h1_count": 1,
+      "h1_text": "Scaling applications through cloud-native infrastructure",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 7,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Scaling applications through cloud-native infrastructure"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Application requests"
+        },
+        {
+          "level": 3,
+          "text": "Supporting data"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 6,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 5,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://aws.amazon.com/solutions/case-studies/cafu-case-study/",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies",
+        "/assessment?service=cloud",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Cloud infrastructure and DevOps | CAFU industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / CAFU CS-04 / CLOUD AND DEVOPS Scaling applications through cloud-native infrastructure A growing vehicle services platform restructured its application architecture to improve delivery speed and handle increasing demand. CAFU / On-demand vehicle services / Published by AWS Publisher-reported outcome 100% engineering productivity improvement AWS headline; CAFU describes productivity as more than doubling. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: AWS customer story 100% engineering productivity improvement AWS headline; CAFU describes productivity as more than doubling. 50%+ lower latency for some endpoints The publisher reports over 50% for some endpoints. About 30% lower infrastructure spending CAFU customer statement; AWS headline also says 30%. Up to 99.99% database availability AWS-reported peak avai"
+    },
+    {
+      "file": "case-studies-enterprise-modernization.html",
+      "http_status": 200,
+      "title": "AI-assisted enterprise modernization | Altisource industry case study | Nova",
+      "title_len": 76,
+      "meta_description": "Explore AWS-reported Altisource modernization results and lessons in context-aware AI-assisted software engineering.",
+      "description_len": 116,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/enterprise-modernization",
+      "robots_meta": null,
+      "og_title": "AI-assisted enterprise modernization | Altisource industry case study | Nova",
+      "og_description": "Explore AWS-reported Altisource modernization results and lessons in context-aware AI-assisted software engineering.",
+      "h1_count": 1,
+      "h1_text": "Modernizing enterprise software with AI-assisted engineering",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 6,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Modernizing enterprise software with AI-assisted engineering"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Engineering workflow"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 6,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 5,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://aws.amazon.com/solutions/case-studies/altisource-case-study/",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies",
+        "/assessment?service=modernization",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "AI-assisted enterprise modernization | Altisource industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / Altisource CS-06 / ENTERPRISE MODERNIZATION Modernizing enterprise software with AI-assisted engineering An enterprise software team incorporated AI-assisted development and connected project context to accelerate modernization of established applications. Altisource / Real estate and mortgage technology / Published by AWS Publisher-reported outcome 350,000+ lines of legacy Java modernized Reported by AWS; the source does not tie all lines to the four-month application delivery period. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: AWS customer story 350,000+ lines of legacy Java modernized Reported by AWS; the source does not tie all lines to the four-month application delivery period. Up to 25% productivity improvement Reported for one modernization team, not company-wide. 4 new applications deli"
+    },
+    {
+      "file": "case-studies-government-automation.html",
+      "http_status": 200,
+      "title": "Government workflow automation | Home Office industry case study | Nova",
+      "title_len": 71,
+      "meta_description": "Explore Microsoft's reported Home Office results and lessons in governed low-code development and workflow automation.",
+      "description_len": 118,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/government-automation",
+      "robots_meta": null,
+      "og_title": "Government workflow automation | Home Office industry case study | Nova",
+      "og_description": "Explore Microsoft's reported Home Office results and lessons in governed low-code development and workflow automation.",
+      "h1_count": 1,
+      "h1_text": "Transforming manual government operations",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 7,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Transforming manual government operations"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Solution lifecycle"
+        },
+        {
+          "level": 3,
+          "text": "Governance"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 7,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 6,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://www.microsoft.com/en/customers/story/26940-home-office-power-apps",
+        "/case-studies/government-modernization",
+        "/case-studies/ai-financial-services",
+        "/case-studies",
+        "/assessment?service=automation",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Government workflow automation | Home Office industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / UK Home Office CS-02 / GOVERNMENT AUTOMATION Transforming manual government operations A major government department combined low-code development with governance to digitize workflows and expand its capacity to deliver internal software. UK Home Office / Government operations / Published by Microsoft Customer Stories Publisher-reported outcome £63.8M+ benefits from centrally delivered solutions Total benefits include £40.9M cost avoidance, £7.8M direct savings and £15.1M operational efficiency gains; not all are cash savings. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: Microsoft Customer Stories customer story £63.8M+ benefits from centrally delivered solutions Total benefits include £40.9M cost avoidance, £7.8M direct savings and £15.1M operational efficiency gains; not all are cash savings. 60,000"
+    },
+    {
+      "file": "case-studies-government-modernization.html",
+      "http_status": 200,
+      "title": "Government infrastructure modernization | IDEMIA industry case study | Nova",
+      "title_len": 75,
+      "meta_description": "Explore AWS-reported lessons from IDEMIA's legacy application modernization, container adoption and database migration.",
+      "description_len": 119,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/government-modernization",
+      "robots_meta": null,
+      "og_title": "Government infrastructure modernization | IDEMIA industry case study | Nova",
+      "og_description": "Explore AWS-reported lessons from IDEMIA's legacy application modernization, container adoption and database migration.",
+      "h1_count": 1,
+      "h1_text": "Modernizing critical government infrastructure",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 7,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Modernizing critical government infrastructure"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Application path"
+        },
+        {
+          "level": 3,
+          "text": "Data path"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 8,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 7,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://aws.amazon.com/solutions/case-studies/idemia-case-study/",
+        "/case-studies/government-automation",
+        "/case-studies/ai-financial-services",
+        "/case-studies",
+        "/assessment?service=modernization",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Government infrastructure modernization | IDEMIA industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / IDEMIA Civil Identity CS-01 / GOVERNMENT MODERNIZATION Modernizing critical government infrastructure A government technology provider moved aging application infrastructure toward cloud-native services while addressing operational costs and technical debt. IDEMIA Civil Identity / Public-sector identity and driver licensing technology / Published by AWS Publisher-reported outcome 30% lower total cost of ownership AWS-reported TCO reduction. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: AWS customer story 30% lower total cost of ownership AWS-reported TCO reduction. 4× faster application transformation Reported for .NET modernization using AWS Transform. 25% lower database operating costs Reported savings after migration to Aurora PostgreSQL. Up to 40% hosting cost savings Linux containers compared "
+    },
+    {
+      "file": "case-studies-scalable-web-engineering.html",
+      "http_status": 200,
+      "title": "Scalable web engineering | Ramp industry case study | Nova",
+      "title_len": 58,
+      "meta_description": "Explore Vercel's reported Ramp website migration and lessons in incremental delivery and traffic resilience.",
+      "description_len": 108,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies/scalable-web-engineering",
+      "robots_meta": null,
+      "og_title": "Scalable web engineering | Ramp industry case study | Nova",
+      "og_description": "Explore Vercel's reported Ramp website migration and lessons in incremental delivery and traffic resilience.",
+      "h1_count": 1,
+      "h1_text": "Engineering a website for extreme traffic demand",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 9,
+        "h3": 7,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Engineering a website for extreme traffic demand"
+        },
+        {
+          "level": 2,
+          "text": "Reported outcomes"
+        },
+        {
+          "level": 2,
+          "text": "The challenge"
+        },
+        {
+          "level": 2,
+          "text": "The documented solution"
+        },
+        {
+          "level": 3,
+          "text": "Website migration"
+        },
+        {
+          "level": 3,
+          "text": "Separate initiative"
+        },
+        {
+          "level": 2,
+          "text": "Technologies named by the publisher"
+        },
+        {
+          "level": 2,
+          "text": "Questions to carry into your own work"
+        },
+        {
+          "level": 3,
+          "text": "Discovery questions"
+        },
+        {
+          "level": 2,
+          "text": "Original publisher source"
+        },
+        {
+          "level": 2,
+          "text": "More industry examples"
+        },
+        {
+          "level": 2,
+          "text": "Facing a similar technology challenge?"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 6,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 5,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies",
+        "https://vercel.com/customers/how-ramp-kept-100-uptime-through-100x-traffic-surges-on-vercel",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies",
+        "/assessment?service=software",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Scalable web engineering | Ramp industry case study | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice / Ramp CS-05 / WEB ENGINEERING Engineering a website for extreme traffic demand A financial operations platform rebuilt its marketing website incrementally, testing performance while migrating important pages. Ramp / Financial technology / Published by Vercel Publisher-reported outcome 100% uptime during reported marketing-event surges Publisher-reported observation; duration is unspecified. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Reported outcomes Attribution: Vercel customer story 100% uptime during reported marketing-event surges Publisher-reported observation; duration is unspecified. 100× traffic spikes above normal levels Described for marketing events; absolute traffic is unspecified. 0% error rate during those surges Reported by Vercel for the same events. These figures are reported by the original publisher and have not been indepen"
+    },
+    {
+      "file": "case-studies.html",
+      "http_status": 200,
+      "title": "Technology in Practice | Case Studies | Nova",
+      "title_len": 44,
+      "meta_description": "Explore six external industry case studies from AWS, Microsoft, OpenAI and Vercel, with documented technology choices and publisher-reported outcomes.",
+      "description_len": 150,
+      "canonical": "https://nova-it-solutions.vercel.app/case-studies",
+      "robots_meta": null,
+      "og_title": "Technology in Practice | Nova IT Solutions",
+      "og_description": "External industry examples of modernization, automation, AI, cloud and software engineering.",
+      "h1_count": 1,
+      "h1_text": "Real challenges. Real technology. Measurable outcomes.",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 2,
+        "h3": 10,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Real challenges. Real technology. Measurable outcomes."
+        },
+        {
+          "level": 2,
+          "text": "Industry case study library"
+        },
+        {
+          "level": 3,
+          "text": "Modernizing critical government infrastructure"
+        },
+        {
+          "level": 3,
+          "text": "Transforming manual government operations"
+        },
+        {
+          "level": 3,
+          "text": "Connecting AI with financial operations"
+        },
+        {
+          "level": 3,
+          "text": "Scaling applications through cloud-native infrastructure"
+        },
+        {
+          "level": 3,
+          "text": "Engineering a website for extreme traffic demand"
+        },
+        {
+          "level": 3,
+          "text": "Modernizing enterprise software with AI-assisted engineering"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 18,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 17,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/",
+        "/case-studies/government-modernization",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies/government-automation",
+        "/case-studies/ai-financial-services",
+        "/case-studies/ai-financial-services",
+        "/case-studies/cloud-infrastructure",
+        "/case-studies/cloud-infrastructure",
+        "/case-studies/scalable-web-engineering",
+        "/case-studies/scalable-web-engineering",
+        "/case-studies/enterprise-modernization",
+        "/case-studies/enterprise-modernization",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Technology in Practice | Case Studies | Nova Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Home / Technology in Practice TECHNOLOGY IN PRACTICE Real challenges. Real technology. Measurable outcomes. Explore how organizations are modernizing infrastructure, connecting systems and improving operations through technology. These industry examples illustrate the engineering decisions behind practical transformation. External industry case studies. Results are reported by the original publishers; these are not Nova client engagements or guarantees of future outcomes. Industry case study library 06 PUBLISHER ACCOUNTS CS-01 Government modernization / IDEMIA Civil Identity / Publisher: AWS Modernizing critical government infrastructure A government technology provider moved aging application infrastructure toward cloud-native services while addressing operational costs and technical debt. AWS Kubernetes Amazon Aurora PostgreSQL Linux 30% lower total cost of ownership AWS-reported TCO reduction. Read case study CS-02 Government automation / UK Home Office / Publisher: Microsoft Customer Stories"
+    },
+    {
+      "file": "homepage.html",
+      "http_status": 200,
+      "title": "Nova IT Solutions | Technology Consulting",
+      "title_len": 41,
+      "meta_description": "Technology consulting, custom software, workflow automation, and technical staffing for government and enterprise organizations.",
+      "description_len": 128,
+      "canonical": "https://nova-it-solutions.vercel.app",
+      "robots_meta": null,
+      "og_title": "Nova IT Solutions | Technology Consulting",
+      "og_description": "Technology consulting, custom software, workflow automation, and technical staffing for government and enterprise organizations.",
+      "h1_count": 1,
+      "h1_text": "Secure IT, software, and staffing for mission-critical operations",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 14,
+        "h3": 43,
+        "h4": 17,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Secure IT, software, and staffing for mission-critical operations"
+        },
+        {
+          "level": 2,
+          "text": "Modernization should reduce risk. We make it practical."
+        },
+        {
+          "level": 3,
+          "text": "Consolidating scattered systems"
+        },
+        {
+          "level": 3,
+          "text": "Reducing manual work"
+        },
+        {
+          "level": 3,
+          "text": "Guiding technology decisions"
+        },
+        {
+          "level": 3,
+          "text": "Introducing secure automation"
+        },
+        {
+          "level": 3,
+          "text": "Strengthening service delivery"
+        },
+        {
+          "level": 2,
+          "text": "You don't need another disconnected IT project. You need a technology partner built around your mission."
+        },
+        {
+          "level": 2,
+          "text": "We listen first."
+        },
+        {
+          "level": 2,
+          "text": "Make the systems and the work fit together."
+        },
+        {
+          "level": 2,
+          "text": "Connect the work around the systems you already have"
+        },
+        {
+          "level": 3,
+          "text": "Existing environment"
+        },
+        {
+          "level": 3,
+          "text": "Integration & workflow"
+        },
+        {
+          "level": 3,
+          "text": "Coordinated operations"
+        },
+        {
+          "level": 3,
+          "text": "Existing environment"
+        },
+        {
+          "level": 3,
+          "text": "Integration & workflow"
+        },
+        {
+          "level": 3,
+          "text": "Coordinated operations"
+        },
+        {
+          "level": 3,
+          "text": "Systems"
+        },
+        {
+          "level": 3,
+          "text": "Workflows"
+        },
+        {
+          "level": 3,
+          "text": "People"
+        },
+        {
+          "level": 2,
+          "text": "Technology expertise. Connected by design."
+        },
+        {
+          "level": 3,
+          "text": "An application around a defined workflow"
+        },
+        {
+          "level": 4,
+          "text": "Experience"
+        },
+        {
+          "level": 4,
+          "text": "Application services"
+        },
+        {
+          "level": 4,
+          "text": "Application data"
+        },
+        {
+          "level": 3,
+          "text": "A connected view of the tools."
+        },
+        {
+          "level": 4,
+          "text": "0 1 Frontend & Mobile Development"
+        },
+        {
+          "level": 4,
+          "text": "0 2 Backend & API Engineering"
+        },
+        {
+          "level": 4,
+          "text": "0 3 Database & Data Engineering"
+        },
+        {
+          "level": 4,
+          "text": "0 4 Cloud & Infrastructure"
+        },
+        {
+          "level": 4,
+          "text": "0 5 DevOps & CI/CD"
+        },
+        {
+          "level": 4,
+          "text": "0 6 Artificial Intelligence & Automation"
+        },
+        {
+          "level": 4,
+          "text": "0 7 Enterprise Systems & Business Integrations"
+        },
+        {
+          "level": 2,
+          "text": "Start by understanding the work. Then shape how technology supports it."
+        },
+        {
+          "level": 3,
+          "text": "Listen & Understand"
+        },
+        {
+          "level": 3,
+          "text": "Discover & Evaluate"
+        },
+        {
+          "level": 3,
+          "text": "Architect & Design"
+        },
+        {
+          "level": 3,
+          "text": "Engineer & Integrate"
+        },
+        {
+          "level": 3,
+          "text": "Validate & Deploy"
+        },
+        {
+          "level": 3,
+          "text": "Monitor & Evolve"
+        },
+        {
+          "level": 3,
+          "text": "A repeatable path from source to operation."
+        },
+        {
+          "level": 4,
+          "text": "COMMIT"
+        },
+        {
+          "level": 4,
+          "text": "VALIDATE"
+        },
+        {
+          "level": 4,
+          "text": "TEST"
+        },
+        {
+          "level": 4,
+          "text": "BUILD"
+        },
+        {
+          "level": 4,
+          "text": "DEPLOY"
+        },
+        {
+          "level": 4,
+          "text": "MONITOR"
+        },
+        {
+          "level": 2,
+          "text": "IT services built for regulated work"
+        },
+        {
+          "level": 3,
+          "text": "IT Services & Automation"
+        },
+        {
+          "level": 3,
+          "text": "Custom Software & IT Systems"
+        },
+        {
+          "level": 3,
+          "text": "IT Staffing & Compliance"
+        },
+        {
+          "level": 2,
+          "text": "Real challenges. Real technology. Measurable outcomes."
+        },
+        {
+          "level": 3,
+          "text": "Modernizing critical government infrastructure"
+        },
+        {
+          "level": 3,
+          "text": "Transforming manual government operations"
+        },
+        {
+          "level": 3,
+          "text": "Connecting AI with financial operations"
+        },
+        {
+          "level": 2,
+          "text": "Is your organization ready for its next stage of modernization?"
+        },
+        {
+          "level": 2,
+          "text": "Practical Capabilities for Secure Operations"
+        },
+        {
+          "level": 3,
+          "text": "Workflow Automation"
+        },
+        {
+          "level": 3,
+          "text": "Operational Dashboards"
+        },
+        {
+          "level": 3,
+          "text": "Security Controls & Documentation"
+        },
+        {
+          "level": 3,
+          "text": "Case & Request Tracking"
+        },
+        {
+          "level": 3,
+          "text": "Secure Document Handling"
+        },
+        {
+          "level": 3,
+          "text": "Custom Toolkits by Mission"
+        },
+        {
+          "level": 4,
+          "text": "Why Choose Nova IT Solutions"
+        },
+        {
+          "level": 2,
+          "text": "We bring technology, operations, and staffing together around your mission."
+        },
+        {
+          "level": 3,
+          "text": "Responsive Delivery"
+        },
+        {
+          "level": 3,
+          "text": "Compliance-Minded"
+        },
+        {
+          "level": 3,
+          "text": "Mission-Focused"
+        },
+        {
+          "level": 3,
+          "text": "Technical Talent"
+        },
+        {
+          "level": 2,
+          "text": "Make your next technology decision with clarity"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 85,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 83,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/services",
+        "/services",
+        "/case-studies/government-modernization",
+        "/case-studies/government-automation",
+        "/case-studies/ai-financial-services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Nova IT Solutions | Technology Consulting Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Modern IT consulting for regulated organizations Secure IT, software, and staffing for mission-critical operations We design, build, and support technology systems for regulated organizations , including government teams and public-sector partners. From custom software and managed IT services to technical staffing and compliance support, we help teams modernize without losing control. Start Free Assessment Request a Strategy Call Supporting organizations across Government Healthcare Legal and finance Operations 01 / MODERNIZATION Modernization should reduce risk. We make it practical. Inside government and regulated organizations, technology rarely fails all at once. It slows, fragments, and creates gaps between people, systems, compliance requirements, and service delivery. We step in. Not to “add software,” but to align IT, workflows, staffing, and compliance around how your organization actually operates. 0 1 Consolidating scattered systems Into secure, manageable operating environments. 0 2 Red"
+    },
+    {
+      "file": "privacy.html",
+      "http_status": 200,
+      "title": "Assessment Privacy Information | Nova IT Solutions",
+      "title_len": 50,
+      "meta_description": "How Nova IT Solutions uses information submitted through the IT readiness assessment.",
+      "description_len": 85,
+      "canonical": "https://nova-it-solutions.vercel.app/privacy",
+      "robots_meta": null,
+      "og_title": "Assessment Privacy Information | Nova IT Solutions",
+      "og_description": "How Nova IT Solutions uses information submitted through the IT readiness assessment.",
+      "h1_count": 1,
+      "h1_text": "Assessment privacy information",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 6,
+        "h3": 4,
+        "h4": 0,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Assessment privacy information"
+        },
+        {
+          "level": 2,
+          "text": "Information you provide"
+        },
+        {
+          "level": 2,
+          "text": "How Nova uses it"
+        },
+        {
+          "level": 2,
+          "text": "Service providers and storage"
+        },
+        {
+          "level": 2,
+          "text": "Information to leave out"
+        },
+        {
+          "level": 2,
+          "text": "Contact"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 4,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 3,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "mailto:info@novateam.team",
+        "tel:+19193515040",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "Assessment Privacy Information | Nova IT Solutions Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Nova IT Solutions Assessment privacy information Last updated: December 4, 2026 Information you provide The assessment asks about your organization type, technology challenges and maturity, organization size, timeline, and investment planning. If you request the full summary, we also ask for your name, work email, and organization. Job title and phone number are optional. Campaign source and the page where you entered the assessment may also be included. How Nova uses it Nova uses your responses to prepare recommendations, assess whether the request aligns with its services, send the requested assessment summary, and respond about the needs you described. The assessment does not subscribe you to unrelated marketing messages. Service providers and storage When you request the full summary, your contact details and answers are sent through Resend so Nova can receive the request and email the summary. This initial version does not save assessments to a Nova database. Email provider processing"
+    },
+    {
+      "file": "services.html",
+      "http_status": 200,
+      "title": "IT Services, Software, and Automation | Nova IT Solutions",
+      "title_len": 57,
+      "meta_description": "Explore Nova IT Solutions services for workflow automation, custom software, IT systems, and operational modernization.",
+      "description_len": 119,
+      "canonical": "https://nova-it-solutions.vercel.app/services",
+      "robots_meta": null,
+      "og_title": "IT Services, Software, and Automation | Nova IT Solutions",
+      "og_description": "Explore Nova IT Solutions services for workflow automation, custom software, IT systems, and operational modernization.",
+      "h1_count": 1,
+      "h1_text": "Technology shaped around the work it needs to support.",
+      "heading_counts": {
+        "h1": 1,
+        "h2": 5,
+        "h3": 12,
+        "h4": 15,
+        "h5": 0,
+        "h6": 0
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Technology shaped around the work it needs to support."
+        },
+        {
+          "level": 2,
+          "text": "Start with the challenge your team needs to solve."
+        },
+        {
+          "level": 3,
+          "text": "IT modernization"
+        },
+        {
+          "level": 4,
+          "text": "Common challenges"
+        },
+        {
+          "level": 4,
+          "text": "A practical approach"
+        },
+        {
+          "level": 4,
+          "text": "ILLUSTRATIVE TECHNOLOGY OPTIONS"
+        },
+        {
+          "level": 4,
+          "text": "Starting point"
+        },
+        {
+          "level": 4,
+          "text": "Nova service"
+        },
+        {
+          "level": 4,
+          "text": "Intended direction"
+        },
+        {
+          "level": 4,
+          "text": "Starting point"
+        },
+        {
+          "level": 4,
+          "text": "Nova service"
+        },
+        {
+          "level": 4,
+          "text": "Intended direction"
+        },
+        {
+          "level": 2,
+          "text": "Start by understanding the work. Then shape how technology supports it."
+        },
+        {
+          "level": 3,
+          "text": "Listen & Understand"
+        },
+        {
+          "level": 3,
+          "text": "Discover & Evaluate"
+        },
+        {
+          "level": 3,
+          "text": "Architect & Design"
+        },
+        {
+          "level": 3,
+          "text": "Engineer & Integrate"
+        },
+        {
+          "level": 3,
+          "text": "Validate & Deploy"
+        },
+        {
+          "level": 3,
+          "text": "Monitor & Evolve"
+        },
+        {
+          "level": 3,
+          "text": "A repeatable path from source to operation."
+        },
+        {
+          "level": 4,
+          "text": "COMMIT"
+        },
+        {
+          "level": 4,
+          "text": "VALIDATE"
+        },
+        {
+          "level": 4,
+          "text": "TEST"
+        },
+        {
+          "level": 4,
+          "text": "BUILD"
+        },
+        {
+          "level": 4,
+          "text": "DEPLOY"
+        },
+        {
+          "level": 4,
+          "text": "MONITOR"
+        },
+        {
+          "level": 2,
+          "text": "Scope starts with the operating need."
+        },
+        {
+          "level": 2,
+          "text": "Before you get started"
+        },
+        {
+          "level": 2,
+          "text": "NOVA"
+        },
+        {
+          "level": 3,
+          "text": "Company"
+        },
+        {
+          "level": 3,
+          "text": "Solutions"
+        },
+        {
+          "level": 3,
+          "text": "Talk to Nova"
+        },
+        {
+          "level": 3,
+          "text": "Contact"
+        }
+      ],
+      "jsonld_blocks": 0,
+      "images": 21,
+      "images_missing_alt_attr": 0,
+      "images_empty_alt": 20,
+      "links": [
+        "#main-content",
+        "/",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/about",
+        "/assessment?service=modernization",
+        "/assessment",
+        "mailto:info@novateam.team?subject=Project%20scope%20and%20delivery",
+        "/about",
+        "/services",
+        "/case-studies",
+        "/assessment",
+        "mailto:info@novateam.team",
+        "/assessment?service=modernization",
+        "/assessment?service=automation",
+        "/assessment?service=software",
+        "/assessment?service=staffing",
+        "/assessment?industry=government",
+        "tel:+19193515040",
+        "mailto:info@novateam.team",
+        "mailto:proposals@novateam.team",
+        "/privacy"
+      ],
+      "visible_text_sample": "IT Services, Software, and Automation | Nova IT Solutions Skip to main content Nova IT Solutions Services Case Studies About Talk to Nova Get Started Services Case Studies About Talk to Nova Get Started Services Technology shaped around the work it needs to support. Explore how software, automation, systems integration, and technical staffing can address different operational needs. The right solution starts with your users, existing environment, and delivery constraints. Service areas Start with the challenge your team needs to solve. Choose an area to see common needs, a practical way to begin, and a conceptual view of the work. IT modernization Workflow automation Custom software Technical staffing IT modernization Make a practical plan for legacy tools, disconnected systems, and the work teams depend on every day. Common challenges — Systems are difficult to maintain — People repeat the same data entry — Teams need clearer handoffs A practical approach 1 Identify the systems and users involved 2 Map dependencies and information flow 3 Set a sequence that fits operating constraints ILLUSTRATIVE TECHNOLOGY OPTIONS Python Django REST APIs PostgreSQL Amazon Web Services (AWS) Techn"
+    }
+  ],
+  "internal_links": [
+    "/",
+    "/about",
+    "/assessment",
+    "/case-studies",
+    "/case-studies/ai-financial-services",
+    "/case-studies/cloud-infrastructure",
+    "/case-studies/enterprise-modernization",
+    "/case-studies/government-automation",
+    "/case-studies/government-modernization",
+    "/case-studies/scalable-web-engineering",
+    "/privacy",
+    "/services"
+  ]
+}
