@@ -47,6 +47,7 @@ export default function NavBar() {
         <div className="hidden items-center gap-8 md:flex">
           <Link href="/services" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Services</Link>
           <Link href="/case-studies" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Case Studies</Link>
+          <Link href="/insights" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">Insights</Link>
           <Link href="/about" className="py-3 text-sm font-medium text-slate-700 transition-colors hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700">About</Link>
           <button data-cal-namespace="30min"
                   data-cal-link="eduardo-mw8tjf/30min" 
@@ -62,6 +63,7 @@ export default function NavBar() {
 
       <div id="mobile-navigation" hidden={!menuOpen} className="border-t border-slate-200 bg-white px-5 py-4 md:hidden">
         <nav aria-label="Mobile navigation" className="mx-auto flex max-w-7xl flex-col items-stretch">
+          <Link href="/insights" onClick={() => setMenuOpen(false)} aria-current={pathname === "/insights" ? "page" : undefined} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">Insights &amp; Resources</Link>
           {[["Services", "/services"], ["Case Studies", "/case-studies"], ["About", "/about"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setMenuOpen(false)} aria-current={pathname === href ? "page" : undefined} className="flex min-h-12 items-center border-b border-slate-100 text-base font-medium text-slate-800 focus-visible:outline-2 focus-visible:outline-blue-700">{label}</Link>)}
           <button data-cal-namespace="30min"
                   data-cal-link="eduardo-mw8tjf/30min"
