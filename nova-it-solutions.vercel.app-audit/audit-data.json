@@ -1,0 +1,819 @@
+{
+  "meta": {
+    "domain": "nova-it-solutions.vercel.app",
+    "url": "https://nova-it-solutions.vercel.app/",
+    "audit_date": "2026-12-05",
+    "pages_crawled": 12,
+    "html_pages": 12,
+    "sitemap_urls": 12,
+    "data_sources": [
+      "manual sitemap fetch",
+      "saved HTML/header analysis",
+      "Playwright browser review",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PageSpeed Insights",
+      "Lighthouse",
+      "DataForSEO",
+      "backlink index",
+      "bundled claude-seo crawler"
+    ]
+  },
+  "summary": {
+    "health_score": 63,
+    "business_type": "B2B technology consulting and delivery for public-sector, government-contractor, regulated, and enterprise teams",
+    "top_findings": [
+      "Confirm primary domain and brand entity",
+      "Add dedicated service pages and first-party proof",
+      "Add verified Organization and Service structured data"
+    ],
+    "quick_wins": [
+      "Review metadata from fix CSV",
+      "Improve mobile footer touch areas",
+      "Correct homepage heading outline"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 82,
+      "weight": 22,
+      "what_works": [
+        "All 12 sitemap URLs returned 200",
+        "robots.txt allows crawling and declares sitemap",
+        "HTTP redirects to HTTPS and HSTS is present"
+      ],
+      "findings": [
+        {
+          "title": "Confirm primary brand domain and identity",
+          "severity": "High",
+          "description": "Six WebSearch proxy checks did not surface the audited host; profile and site domain/location/year details differ. DNS lookup failure was environment-specific.",
+          "recommendation": "Confirm the canonical domain and entity facts before aligning profiles or adding sameAs/local schema.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Compare owned profiles and redirects with the confirmed production domain."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 58,
+      "weight": 23,
+      "what_works": [
+        "Clear service offer, assessment funnel, and delivery approach"
+      ],
+      "findings": [
+        {
+          "title": "Add first-party proof and focused service pages",
+          "severity": "High",
+          "description": "One general services route serves several offerings; no Nova-owned outcomes or client proof were observed in the 12-page corpus.",
+          "recommendation": "Create dedicated pages for confirmed services and publish approved first-party evidence.",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm pages are indexable, internally linked, in sitemap, and backed by verified claims."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 72,
+      "weight": 20,
+      "what_works": [
+        "12/12 pages have unique title, description, canonical, and one H1"
+      ],
+      "findings": [
+        {
+          "title": "Review title and description lengths",
+          "severity": "Low",
+          "description": "Five titles exceed 60 characters and seven descriptions are below 120; these are review heuristics.",
+          "recommendation": "Review the proposed title/description CSV against final copy.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-crawl and confirm unique, accurate metadata."
+        }
+      ]
+    },
+    {
+      "name": "Schema",
+      "score": 25,
+      "weight": 10,
+      "what_works": [
+        "No malformed JSON-LD detected because no JSON-LD was present"
+      ],
+      "findings": [
+        {
+          "title": "Add verified structured data",
+          "severity": "Medium",
+          "description": "Zero JSON-LD blocks were detected on 12 pages.",
+          "recommendation": "Add Organization schema after confirming entity details and Service schema on dedicated pages.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Validate syntax and visible fact parity."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "score": 70,
+      "weight": 10,
+      "what_works": [
+        "Mobile sample had no overflow, CLS 0, and 432ms observed LCP in warm context"
+      ],
+      "findings": [
+        {
+          "title": "Collect lab and field performance data",
+          "severity": "Medium",
+          "description": "Only one warm, unthrottled browser sample was available; no PSI, Lighthouse, or CrUX data.",
+          "recommendation": "Establish representative cold/warm lab runs and field monitoring.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Review PSI and CrUX reports on representative routes."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 32,
+      "weight": 10,
+      "what_works": [
+        "HTML content is readable and robots allows crawlers"
+      ],
+      "findings": [
+        {
+          "title": "Strengthen entity and machine-readable site context",
+          "severity": "Medium",
+          "description": "llms.txt, ai-catalog.json, and webmcp discovery route returned 404; brand grounding is ambiguous.",
+          "recommendation": "Confirm identity, improve first-party content, then optionally publish an accurate llms.txt.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-fetch optional endpoints and re-run exact search queries."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 90,
+      "weight": 5,
+      "what_works": [
+        "174 images across corpus; no missing alt attributes",
+        "Homepage had zero broken images in browser"
+      ],
+      "findings": []
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback) and manual question synthesis",
+    "note": "Monthly search volume, numeric difficulty, and current positions are unmeasured and intentionally null. Qualitative difficulty and opportunity are inferred.",
+    "items": [
+      {
+        "keyword": "IT consulting for government contractors",
+        "cluster": "Government contractor IT",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create an audience-specific landing page with verified capabilities, procurement context, and an assessment CTA.",
+        "target_url": "https://nova-it-solutions.vercel.app/industries/government-contractors"
+      },
+      {
+        "keyword": "government IT modernization consulting",
+        "cluster": "Public-sector modernization",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a focused modernization page with scope, risks, approach, and first-party proof when available.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/it-modernization"
+      },
+      {
+        "keyword": "application modernization services for public sector",
+        "cluster": "Public-sector modernization",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Add a public-sector use-case page and explain phased migration and continuity planning.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/it-modernization"
+      },
+      {
+        "keyword": "government workflow automation consulting",
+        "cluster": "Workflow automation",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a workflow automation landing page with governance, intake, approvals, and integrations.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/workflow-automation"
+      },
+      {
+        "keyword": "workflow automation for regulated organizations",
+        "cluster": "Workflow automation",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Expand the automation page with role controls, auditability, and human-review requirements.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/workflow-automation"
+      },
+      {
+        "keyword": "custom software development for government contractors",
+        "cluster": "Custom software",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a contractor-specific software page covering systems, integration, security boundaries, and delivery.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/custom-software"
+      },
+      {
+        "keyword": "custom software for regulated organizations",
+        "cluster": "Custom software",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Add a regulated-industry landing page and state only verified compliance capabilities.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/custom-software"
+      },
+      {
+        "keyword": "secure custom software development for government",
+        "cluster": "Custom software",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Explain secure delivery controls and explicitly distinguish support from certification or authorization.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/custom-software"
+      },
+      {
+        "keyword": "technical staffing for government contractors",
+        "cluster": "Technical staffing",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a staffing page with supported roles, engagement models, screening, and contract fit.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/technical-staffing"
+      },
+      {
+        "keyword": "government IT staffing and staff augmentation",
+        "cluster": "Technical staffing",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Publish a public-sector staffing page and answer buyer questions about procurement and onboarding.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/technical-staffing"
+      },
+      {
+        "keyword": "IT readiness assessment for government contractors",
+        "cluster": "Readiness assessment",
+        "intent": "Transactional",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Clarify what the assessment evaluates, who it is for, what the visitor receives, and privacy boundaries.",
+        "target_url": "https://nova-it-solutions.vercel.app/assessment"
+      },
+      {
+        "keyword": "IT readiness assessment for regulated organizations",
+        "cluster": "Readiness assessment",
+        "intent": "Transactional",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Add assessment dimensions and a methodology page linked from the assessment intro.",
+        "target_url": "https://nova-it-solutions.vercel.app/assessment"
+      },
+      {
+        "keyword": "government contractor IT compliance automation",
+        "cluster": "Compliance workflow",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Publish a workflow-focused use case without claiming certifications or guaranteed compliance.",
+        "target_url": "https://nova-it-solutions.vercel.app/industries/government-contractors"
+      },
+      {
+        "keyword": "compliance tracking software for government contractors",
+        "cluster": "Compliance workflow",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Explain whether Nova builds custom tracking systems or provides support services; avoid product language if no product exists.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/workflow-automation"
+      },
+      {
+        "keyword": "secure document workflow for public sector",
+        "cluster": "Document workflow",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a workflow guide explaining access, retention, approvals, and integration questions.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/workflow-automation"
+      },
+      {
+        "keyword": "legacy system integration for government agencies",
+        "cluster": "Integration",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Add an integration use-case page with discovery and migration constraints.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/it-modernization"
+      },
+      {
+        "keyword": "managed IT services for regulated organizations",
+        "cluster": "Managed IT",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Clarify managed-service scope, response model, locations, and exclusions on a dedicated page.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/managed-it"
+      },
+      {
+        "keyword": "government cloud migration consulting",
+        "cluster": "Cloud modernization",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Add a cloud migration page with workload assessment, data handling, rollback, and hosting choices.",
+        "target_url": "https://nova-it-solutions.vercel.app/services/cloud-migration"
+      },
+      {
+        "keyword": "AI automation for government subcontractors",
+        "cluster": "AI automation",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "Create a use-case page that covers human review, data access, evaluation, and security boundaries.",
+        "target_url": "https://nova-it-solutions.vercel.app/industries/government-contractors"
+      },
+      {
+        "keyword": "workflow modernization for healthcare operations",
+        "cluster": "Regulated industry workflows",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured",
+        "serp_features": [],
+        "recommended_action": "If healthcare remains a target market, publish a dedicated page grounded in confirmed experience and safeguards.",
+        "target_url": "https://nova-it-solutions.vercel.app/industries/healthcare"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "What should a government contractor’s IT readiness assessment cover?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "BOFU",
+        "answered_on_site": true,
+        "target_url": "https://nova-it-solutions.vercel.app/assessment",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How can a team modernize legacy government systems without disrupting service?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "Which workflows are good candidates for automation?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How do regulated teams keep human review in AI workflows?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "What should technical staffing support include for a government program?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "BOFU",
+        "answered_on_site": false,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How can custom software integrate with existing systems?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": true,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How should teams plan cloud migration for regulated workloads?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How long does application modernization usually take?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "What information is needed before an IT readiness assessment?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "BOFU",
+        "answered_on_site": true,
+        "target_url": "https://nova-it-solutions.vercel.app/assessment",
+        "serp_format": "Answer block with steps or checklist"
+      },
+      {
+        "question": "How should a contractor manage compliance records and approvals?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "MOFU",
+        "answered_on_site": false,
+        "target_url": "https://nova-it-solutions.vercel.app/services",
+        "serp_format": "Answer block with steps or checklist"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Representative category-query WebSearch examples; not a verified top-organic overlap sample",
+    "competitors": [
+      "us.sorint.com",
+      "ey.com",
+      "cgi.com",
+      "elitetechnical.com"
+    ],
+    "dimensions": [
+      {
+        "dimension": "Dedicated service and audience pages",
+        "your_site": "One general services route",
+        "competitors": "Representative results expose dedicated consulting, federal modernization, or government staffing pages",
+        "winner": "Competitors"
+      },
+      {
+        "dimension": "First-party outcome proof",
+        "your_site": "No Nova-owned case proof observed in crawled pages; external industry cases are disclosed",
+        "competitors": "Some results publish outcome examples or case proof",
+        "winner": "Competitors"
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Dedicated service pages",
+      "gap_type": "Missing page",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "Several commercial offerings share one general services route.",
+      "recommended_format": "Service landing pages",
+      "priority": "High",
+      "effort": "High"
+    },
+    {
+      "topic": "Nova-owned customer evidence",
+      "gap_type": "Missing proof",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "External case studies do not establish Nova delivery outcomes.",
+      "recommended_format": "Approved customer case studies or testimonials",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Government contractor and regulated-sector audience paths",
+      "gap_type": "Missing page",
+      "funnel_stage": "MOFU",
+      "why_it_matters": "Audience-specific commercial needs are not covered by dedicated pages.",
+      "recommended_format": "Industry pages grounded in confirmed experience",
+      "priority": "High",
+      "effort": "High"
+    },
+    {
+      "topic": "Assessment and modernization education",
+      "gap_type": "Missing page",
+      "funnel_stage": "TOFU",
+      "why_it_matters": "No resource hub or answer-led guides appeared in sitemap.",
+      "recommended_format": "Guides, checklists, and methodology",
+      "priority": "Medium",
+      "effort": "Medium"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Crawlable, readable pages with a declared sitemap; entity ambiguity, absent structured data, and missing optional machine-readable endpoints limit grounding.",
+    "score": 32,
+    "citability_score": null,
+    "agentic_fraction": "Not measured",
+    "llms_txt": "Missing",
+    "crawlers": {
+      "robots": "Allowed",
+      "sitemap": "Present (12 URLs)",
+      "ai-catalog.json": "Missing (404)",
+      ".well-known/webmcp.json": "Missing (404)"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-05",
+    "recheck_date": "2027-01-04",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time WebSearch proxy snapshot; search results vary by engine, query, location, and time. Not a live assistant scraper or Google ranking report.",
+    "queries": [
+      {
+        "query": "site:nova-it-solutions.vercel.app \"Nova IT Solutions\"",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      },
+      {
+        "query": "\"Nova IT Solutions\" \"regulated organizations\"",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      },
+      {
+        "query": "\"Nova IT Solutions\" Charlotte government technology consulting",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      },
+      {
+        "query": "\"Nova IT Solutions\" IT readiness assessment",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      },
+      {
+        "query": "\"Nova IT Solutions\" \"mission-critical operations\"",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      },
+      {
+        "query": "\"Nova IT Solutions\" government contractor workflow automation custom software",
+        "query_type": "Use-Case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "No audited-host claim surfaced; unrelated same-name entities appeared in some result sets."
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "Nova IT Solutions (site display name; legal entity unconfirmed)",
+    "alternate_names": [
+      "Nova IT Solutions (LinkedIn)",
+      "Nova IT Solutions (The Manifest listing)"
+    ],
+    "profiles": [
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/company/novadevsolutions",
+        "links_to_site": true,
+        "name_match": "Exact",
+        "facts_status": "Contradicts site",
+        "notes": "Lists www.novadev.solutions, Raleigh, and 2024; confirm same entity, domain, location, and founding year."
+      },
+      {
+        "platform": "Directory",
+        "url": "https://themanifest.com/company/nova-it-solutions-0",
+        "links_to_site": false,
+        "name_match": "Exact",
+        "facts_status": "Contradicts site",
+        "notes": "Lists Charlotte and 2023; the founding year conflicts with LinkedIn; entity match needs confirmation."
+      }
+    ],
+    "fact_contradictions": [
+      "LinkedIn says Raleigh while audited footer and The Manifest say Charlotte.",
+      "LinkedIn says founded 2024 while The Manifest says founded 2023.",
+      "LinkedIn website differs from audited Vercel canonical hostname."
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: canonical production domain",
+      "TO CONFIRM: legal organization name and matching profiles",
+      "TO CONFIRM: official logo URL, address/location, and sameAs links",
+      "TO CONFIRM: exact service scope, target markets, and any first-party client outcomes"
+    ],
+    "files": [
+      {
+        "filename": "01-organization-schema.jsonld",
+        "type": "jsonld",
+        "title": "Organization JSON-LD draft",
+        "target": "Canonical homepage head",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-service-schema.jsonld",
+        "type": "jsonld",
+        "title": "Service JSON-LD template",
+        "target": "Confirmed service page head",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-robots-or-llms.txt",
+        "type": "txt",
+        "title": "Robots preservation and optional llms draft",
+        "target": "robots.txt and optional /llms.txt",
+        "impact": "Low",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Titles and descriptions",
+        "target": "Current sitemap pages",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Copy and profile checklist",
+        "target": "Homepage and owned profiles",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "status": "Not measured",
+      "note": "No backlink provider; Common Crawl index request returned 504."
+    },
+    "sxo": {
+      "status": "Directional review",
+      "note": "A single services route appears to carry distinct commercial intents."
+    },
+    "visual_mobile": {
+      "viewport": "390x844",
+      "horizontal_overflow_px": 0,
+      "broken_homepage_images": 0,
+      "console_errors": 0,
+      "console_warnings": 0,
+      "touch_targets_under_44px": 13,
+      "touch_targets_checked": 36
+    }
+  },
+  "limitations": [
+    "No GSC/GA4 credentials; traffic, queries, conversions, and index coverage unavailable.",
+    "No CrUX/PSI/Lighthouse; one warm unthrottled Playwright sample is not field CWV.",
+    "No paid keyword/rank/backlink source; numeric demand/rank fields are null.",
+    "All sitemap pages checked, but no bundled BFS crawler; unsitemap and dynamic routes may be undiscovered.",
+    "LinkedIn-listed domain DNS lookup failed from audit environment only."
+  ],
+  "recheck": {
+    "target_date": "2027-01-04",
+    "checks": [
+      "Re-run six Search & Entity Grounding queries",
+      "Re-fetch robots, sitemap, canonicals, metadata, and structured data",
+      "Validate schema with Schema Markup Validator and Rich Results Test as applicable",
+      "Collect PageSpeed Insights and CrUX data if available",
+      "Review mobile overflow, touch areas, images, console",
+      "Compare GSC clicks/impressions and assessment completions if instrumented"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Quick Wins (Days 1–7)",
+        "file": "ACTION-PLAN.md"
+      },
+      {
+        "name": "Strategic Investments (Weeks 2–8)",
+        "file": "ACTION-PLAN.md"
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "CONFIRM SERVICE NAME",
+  "serviceType": "CONFIRM VISIBLE SERVICE TYPE",
+  "description": "Use a concise description that matches the visible service page copy.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Nova IT Solutions",
+    "url": "https://CONFIRM-CANONICAL-DOMAIN/"
+  },
+  "url": "https://CONFIRM-CANONICAL-DOMAIN/CONFIRM-SERVICE-PATH"
+}

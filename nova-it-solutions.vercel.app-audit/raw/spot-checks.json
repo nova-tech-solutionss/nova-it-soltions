@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-12-05",
+  "checks": [
+    {"url": "http://nova-it-solutions.vercel.app/", "status": 308, "result": "redirects to HTTPS"},
+    {"url": "https://nova-it-solutions.vercel.app/", "status": 200, "result": "HSTS present; captured headers in homepage.headers"},
+    {"url": "https://nova-it-solutions.vercel.app/contact", "result": "one redirect to /assessment; final status 200"},
+    {"url": "https://nova-it-solutions.vercel.app/llms.txt", "status": 404},
+    {"url": "https://nova-it-solutions.vercel.app/ai-catalog.json", "status": 404},
+    {"url": "https://nova-it-solutions.vercel.app/.well-known/webmcp.json", "status": 404},
+    {"url": "https://www.novadev.solutions/", "result": "DNS resolution failed from this audit environment; not treated as proof that the domain is globally unavailable"},
+    {"url": "https://novadev.solutions/", "result": "DNS resolution failed from this audit environment; not treated as proof that the domain is globally unavailable"},
+    {"url": "https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=nova-it-solutions.vercel.app%2F*&output=json", "result": "HTTP 504 from Common Crawl index; no backlink count inferred"}
+  ],
+  "playwright_sample": {
+    "viewport": "390x844 CSS px",
+    "h1_count": 1,
+    "horizontal_overflow_px": 0,
+    "broken_homepage_images": 0,
+    "images_missing_alt_attribute": 0,
+    "load_event_ms": 395,
+    "lcp_ms": 432,
+    "cls": 0,
+    "resource_count": 38,
+    "transfer_bytes": 5400,
+    "caveat": "One unthrottled browser run in a warm browser context; these are not field Core Web Vitals or a Lighthouse/PageSpeed score."
+  },
+  "console": {"errors": 0, "warnings": 0, "scope": "fresh homepage navigation after the browser checks"}
+}
