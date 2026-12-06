@@ -26,19 +26,7 @@ export default function PublicLayout({
 }) {
   return (
     <>
-      {/* Google tag (gtag.js)  */}
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-5WN9CP1ND8"
-  strategy="afterInteractive"
-  async />
-      <Script id="google-analytics" strategy="afterInteractive">
-            {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-
-          gtag('config', 'G-5WN9CP1ND8');
-        `}
-      </Script>
+      
       {/* Google Tag Manager Search Console */}
       <meta name="google-site-verification" content="DEohOwrKiQlUj-eSCx_txHLBMIA72YAKBDs3-45fC4o" />
       <a href="#main-content" className="skip-link">Skip to main content</a>
