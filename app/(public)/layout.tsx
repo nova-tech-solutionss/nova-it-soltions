@@ -39,6 +39,8 @@ export default function PublicLayout({
           gtag('config', 'G-5WN9CP1ND8');
         `}
       </Script>
+      {/* Google Tag Manager Search Console */}
+      <meta name="google-site-verification" content="DEohOwrKiQlUj-eSCx_txHLBMIA72YAKBDs3-45fC4o" />
       <a href="#main-content" className="skip-link">Skip to main content</a>
       <NavBar />
       {children}
